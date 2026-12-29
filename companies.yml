@@ -251,11 +251,6 @@ greenhouse:
   security_company: true
 - name: ZipRecruiter
   slug: ziprecruiter
-- name: Chainalysis
-  slug: chainalysis-careers
-- name: Trail of Bits
-  slug: trailofbits1
-  security_company: true
 - name: Chainguard
   slug: chainguard
   security_company: true
@@ -264,9 +259,6 @@ greenhouse:
   security_company: true
 - name: Endor Labs
   slug: endorlabs
-  security_company: true
-- name: Material Security
-  slug: materialsecurity
   security_company: true
 lever:
 - name: Anchorage Digital
@@ -374,33 +366,17 @@ ashby:
   slug: writer
 - name: Zip
   slug: zip
-- name: Abnormal AI
-  slug: abnormal
-  security_company: true
 - name: HackerOne
   slug: hackerone
   security_company: true
 - name: Snyk
   slug: snyk
   security_company: true
-- name: GreyNoise
-  slug: greynoise
-  security_company: true
-- name: Flashpoint
-  slug: flashpoint
-  security_company: true
-- name: Armis
-  slug: armis
-  security_company: true
 - name: Illumio
   slug: illumio
   security_company: true
 - name: Cribl
   slug: cribl
-- name: Postman
-  slug: postman
-- name: xAI
-  slug: xai
 workday:
 - name: Adobe
   tenant: adobe

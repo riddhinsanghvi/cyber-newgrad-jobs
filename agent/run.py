@@ -5,6 +5,7 @@
 """
 import json
 import os
+import random
 import sys
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta
@@ -51,8 +52,22 @@ def collect(companies):
             j.update(company=c["name"], security_company=bool(c.get("security_company")), board=board)
         return board, found
 
-    with ThreadPoolExecutor(16) as pool:
-        return dict(pool.map(one, tasks))
+    def workday_in_turn():
+        """All Workday sites share one front door, so read them one by one, in a new order each run."""
+        slow, results, refused = [t for t in tasks if t[0] == "workday"], [], 0
+        random.shuffle(slow)
+        for t in slow:
+            if refused >= 6:  # it is refusing everyone, so stop asking until the next run
+                results.append((f"workday:{t[1]['tenant']}/{t[1]['board']}", None))
+                continue
+            results.append(one(t))
+            refused = refused + 1 if results[-1][1] is None else 0
+        return results
+
+    with ThreadPoolExecutor(12) as pool:
+        slow = pool.submit(workday_in_turn)
+        fast = list(pool.map(one, [t for t in tasks if t[0] != "workday"]))
+        return dict(fast + slow.result())
 
 
 def pick(boards, cfg, readings, today):

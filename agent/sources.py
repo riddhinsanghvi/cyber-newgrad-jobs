@@ -15,6 +15,7 @@ MAX_BYTES = 60_000_000
 
 def fetch(url, payload=None):
     """JSON from a URL, or None. Retries once on a slow or busy host. Never follows redirects."""
+    wait = 3
     for attempt in range(2):
         try:
             with requests.request("POST" if payload else "GET", url, json=payload, headers=HEADERS,
@@ -30,10 +31,13 @@ def fetch(url, payload=None):
                     print(f"  HTTP {r.status_code} {url[:110]}")
                     return None
                 why = f"HTTP {r.status_code}"
+                if r.status_code == 429:  # asked too fast: wait as long as the site says
+                    after = r.headers.get("Retry-After", "")
+                    wait = min(int(after), 60) if after.isdigit() else 15
         except (requests.RequestException, ValueError) as e:
             why = type(e).__name__
         if attempt == 0:
-            time.sleep(3)
+            time.sleep(wait)
     print(f"  {why} twice {url[:110]}")
     return None
 
@@ -101,15 +105,21 @@ def ashby(c):
     return out
 
 
+WORKDAY_PAUSE = 1.5  # seconds between requests; Workday refuses faster callers
+
+
 def workday(c):
     """Workday lists hide the description, so read it only for titles that could qualify."""
     host = f"https://{c['tenant']}.{c['instance']}.myworkdayjobs.com"
     api = f"{host}/wday/cxs/{c['tenant']}/{c['board']}"
     paths, answered = {}, False
-    for term in ("cyber", "security", "new grad security"):
-        for offset in (0, 20, 40):
+    for term in ("security", "cyber new grad"):
+        for offset in (0, 20):
+            time.sleep(WORKDAY_PAUSE)
             data = fetch(f"{api}/jobs", {"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": term})
             if not isinstance(data, dict):
+                if not answered:
+                    return None  # refused at the first request, so leave this site alone
                 break
             answered = True
             found = data.get("jobPostings") or []
@@ -119,14 +129,14 @@ def workday(c):
                     paths[path] = j
             if len(found) < 20:
                 break
-            time.sleep(0.3)
-    if not answered:
-        return None
     out = []
     for path, j in paths.items():
-        title = j.get("title") or ""
+        title, listed = j.get("title") or "", j.get("locationsText") or ""
         if not filters.title_ok(title, c.get("security_company")) or filters.level(title) == "intern":
             continue
+        if filters.FOREIGN.search(listed) and not filters.is_us(listed):
+            continue
+        time.sleep(WORKDAY_PAUSE)
         info = (fetch(f"{api}{path}") or {}).get("jobPostingInfo")
         if not info:
             continue
@@ -136,7 +146,6 @@ def workday(c):
             where += ", United States"
         out.append({"title": title, "location": where, "url": f"{host}/{c['board']}{path}",
                     "posted": _day(info.get("startDate")), "description": info.get("jobDescription") or ""})
-        time.sleep(0.2)
     return out
 
 

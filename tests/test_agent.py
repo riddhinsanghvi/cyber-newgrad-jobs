@@ -65,7 +65,7 @@ class Sources(unittest.TestCase):
         with mock.patch.object(sources, "fetch", return_value=gh):
             got = sources.greenhouse({"slug": "a"})[0]
         self.assertEqual((got["posted"], got["location"]), ("2026-12-01", "Remote; Canada"))
-        with mock.patch.object(sources, "fetch", return_value=None):
+        with mock.patch.object(sources, "fetch", return_value=None), mock.patch.object(sources, "WORKDAY_PAUSE", 0):
             for read in sources.READERS.values():
                 self.assertIsNone(read({"slug": "a", "tenant": "a", "instance": "wd1", "board": "b"}))
 
