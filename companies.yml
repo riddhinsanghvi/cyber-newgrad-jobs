@@ -1,0 +1,1255 @@
+# Job boards the agent reads directly. Starting list from HackedRico/2027-cyber-jobs (MIT, see NOTICE).
+# Add a company: put its name and the slug from its job board link under the right platform.
+greenhouse:
+- name: 10a Labs
+  slug: 10alabs
+- name: '540'
+  slug: '540'
+- name: Affirm
+  slug: affirm
+- name: Air
+  slug: air
+- name: Airbnb
+  slug: airbnb
+- name: Airtable
+  slug: airtable
+- name: Alloy
+  slug: alloy
+  security_company: true
+- name: Ambiq
+  slug: ambiqmicroinc
+- name: Andesite
+  slug: andesite
+  security_company: true
+- name: Anduril
+  slug: andurilindustries
+- name: Anthropic
+  slug: anthropic
+- name: Apiiro
+  slug: apiiro
+  security_company: true
+- name: Appian
+  slug: appian
+- name: AppOmni
+  slug: appomni
+  security_company: true
+- name: ArmorCode
+  slug: armorcode
+  security_company: true
+- name: Asana
+  slug: asana
+- name: Astera Labs
+  slug: asteraearlycareer2027
+- name: Astranis
+  slug: astranis
+- name: At-Bay
+  slug: atbayjobs
+- name: Axiad
+  slug: axiad
+  security_company: true
+- name: Axon
+  slug: axon
+- name: Axonius
+  slug: axonius
+  security_company: true
+- name: Beyond Identity
+  slug: beyondidentity
+  security_company: true
+- name: BeyondTrust
+  slug: beyondtrust
+  security_company: true
+- name: BigID
+  slug: bigid
+  security_company: true
+- name: Bishop Fox
+  slug: bishopfox
+  security_company: true
+- name: Bitwarden
+  slug: bitwarden
+  security_company: true
+- name: Black Duck
+  slug: blackduck
+  security_company: true
+- name: Block
+  slug: block
+- name: Blue Sky Innovators
+  slug: blueskyinnovators
+- name: Bot Auto
+  slug: botauto
+- name: Braze
+  slug: braze
+- name: Brex
+  slug: brex
+- name: Britive
+  slug: britive
+  security_company: true
+- name: Bugcrowd
+  slug: bugcrowd
+  security_company: true
+- name: Cato Networks
+  slug: catonetworks
+  security_company: true
+- name: Censys
+  slug: censys
+  security_company: true
+- name: Center for AI Safety
+  slug: centerforartificialintelligencesafetyinc
+- name: Chainguard
+  slug: chainguard
+  security_company: true
+- name: Chime
+  slug: chime
+- name: Cloudflare
+  slug: cloudflare
+- name: Cobalt
+  slug: cobaltio
+  security_company: true
+- name: Cockroach Labs
+  slug: cockroachlabs
+- name: Coinbase
+  slug: coinbase
+- name: Commvault
+  slug: commvault
+- name: ConsenSys
+  slug: consensys
+- name: Corelight
+  slug: corelight
+  security_company: true
+- name: Cymulate
+  slug: cymulate
+  security_company: true
+- name: Cyware
+  slug: cyware
+  security_company: true
+- name: Databricks
+  slug: databricks
+- name: Datadog
+  slug: datadog
+- name: Deepwatch
+  slug: deepwatchinc
+  security_company: true
+- name: Descope
+  slug: descope
+  security_company: true
+- name: Dev Technology Group
+  slug: devtechnology
+- name: Discord
+  slug: discord
+- name: Dragos
+  slug: dragos
+  security_company: true
+- name: Dropbox
+  slug: dropbox
+- name: Dropzone AI
+  slug: dropzoneai
+  security_company: true
+- name: Echodyne
+  slug: echodynecorp
+- name: Echodyne
+  slug: echodyneinternships
+- name: Elastic
+  slug: elastic
+- name: Endor Labs
+  slug: endorlabs
+  security_company: true
+- name: Epirus
+  slug: epirus
+- name: Expel
+  slug: expel
+  security_company: true
+- name: Fastly
+  slug: fastly
+- name: Figma
+  slug: figma
+- name: Fireblocks
+  slug: fireblocks
+  security_company: true
+- name: Freedom Technology Solutions Group
+  slug: freedomconsulting
+- name: Gemini
+  slug: gemini
+- name: General Matter
+  slug: generalmatter
+- name: GitLab
+  slug: gitlab
+- name: GoFundMe
+  slug: gofundme
+- name: Goodfire
+  slug: goodfire
+  security_company: true
+- name: Grafana Labs
+  slug: grafanalabs
+- name: GreyNoise
+  slug: greynoiseintelligence
+  security_company: true
+- name: GRVTY
+  slug: grvty
+- name: GuidePoint Security
+  slug: guidepointsecurity
+  security_company: true
+- name: Gusto
+  slug: gusto
+- name: Halcyon
+  slug: halcyon
+  security_company: true
+- name: HawkEye 360
+  slug: hawkeye360
+- name: HeartFlow
+  slug: heartflowinc
+- name: HiddenLayer
+  slug: hiddenlayer
+  security_company: true
+- name: Huntress
+  slug: huntress
+  security_company: true
+- name: ID.me
+  slug: idmeuniversityrecruiting
+  security_company: true
+- name: Instacart
+  slug: instacart
+- name: Island
+  slug: island
+  security_company: true
+- name: Keeper Security
+  slug: keepersecurity
+  security_company: true
+- name: KnowBe4
+  slug: knowbe4
+  security_company: true
+- name: Koddi
+  slug: koddi
+- name: Langan
+  slug: langanengineeringandenvironmentalservicesllc
+- name: Legend Biotech
+  slug: legendcareers
+- name: Lightmatter
+  slug: lightmatter
+- name: Lila Sciences
+  slug: lilasciences
+- name: Lyft
+  slug: lyft
+- name: Mach Industries
+  slug: machindustries
+- name: Mercury
+  slug: mercury
+- name: Minitab
+  slug: minitab
+- name: MongoDB
+  slug: mongodb
+- name: MORSE Corp
+  slug: morsecorpcoop
+- name: Netskope
+  slug: netskope
+  security_company: true
+- name: New Relic
+  slug: newrelic
+- name: New York ISO
+  slug: nyisocoops
+- name: New York ISO
+  slug: nyisointernships
+- name: NinjaOne
+  slug: ninjaone
+- name: Nintendo
+  slug: nintendo
+- name: Nozomi Networks
+  slug: nozominetworks
+  security_company: true
+- name: Obsidian Security
+  slug: obsidiansecurity
+  security_company: true
+- name: Octaura
+  slug: octaura
+- name: Okta
+  slug: okta
+  security_company: true
+- name: Onapsis
+  slug: onapsis
+  security_company: true
+- name: OneTrust
+  slug: onetrust
+  security_company: true
+- name: Orca Security
+  slug: orcasecurity
+  security_company: true
+- name: Osano
+  slug: osano
+  security_company: true
+- name: PagerDuty
+  slug: pagerduty
+- name: Pindrop
+  slug: pindropsecurity
+  security_company: true
+- name: Ping Identity
+  slug: pingidentity
+  security_company: true
+- name: Pinterest
+  slug: pinterest
+- name: Praetorian
+  slug: praetorian
+  security_company: true
+- name: Raft
+  slug: raft
+- name: Recorded Future
+  slug: recordedfuture
+  security_company: true
+- name: Reddit
+  slug: reddit
+- name: Relativity Space
+  slug: relativity
+- name: Ripple
+  slug: ripple
+- name: Robinhood
+  slug: robinhood
+- name: Roblox
+  slug: roblox
+- name: Rocket Lab Corporation
+  slug: rocketlab
+- name: Rubrik
+  slug: rubrik
+- name: runZero
+  slug: runzero
+  security_company: true
+- name: Salt Security
+  slug: saltsecurity
+  security_company: true
+- name: Samsara
+  slug: samsara
+- name: Samsung Research America
+  slug: samsungresearchamericainternship
+- name: Scale AI
+  slug: scaleai
+- name: Schonfeld
+  slug: schonfeld
+- name: SecurityScorecard
+  slug: securityscorecard
+  security_company: true
+- name: SentinelOne
+  slug: sentinellabs
+  security_company: true
+- name: Shift5
+  slug: shift5
+  security_company: true
+- name: SixGen
+  slug: sixgeninc
+  security_company: true
+- name: Snorkel AI
+  slug: snorkelai
+- name: Socket
+  slug: socket
+  security_company: true
+- name: SpaceX
+  slug: spacex
+- name: SpecterOps
+  slug: specterops
+  security_company: true
+- name: SpyCloud
+  slug: spycloud
+  security_company: true
+- name: STR
+  slug: systemstechnologyresearch
+  security_company: true
+- name: Stripe
+  slug: stripe
+- name: Sumo Logic
+  slug: sumologic
+- name: Sweet Security
+  slug: sweetsecurity
+  security_company: true
+- name: Synack
+  slug: synack
+  security_company: true
+- name: Tailscale
+  slug: tailscale
+  security_company: true
+- name: Tanium
+  slug: tanium
+  security_company: true
+- name: Tenable
+  slug: tenableinc
+  security_company: true
+- name: The New York Times
+  slug: thenewyorktimes
+- name: Tines
+  slug: tines
+  security_company: true
+- name: Toast
+  slug: toast
+- name: Together AI
+  slug: togetherai
+- name: Torq
+  slug: torq
+  security_company: true
+- name: Transcend
+  slug: transcendinc
+  security_company: true
+- name: Transmit Security
+  slug: transmitsecurity
+  security_company: true
+- name: True Anomaly
+  slug: trueanomalyinc
+- name: Twilio
+  slug: twilio
+- name: Twitch
+  slug: twitch
+- name: Two Six Technologies
+  slug: twosixtechnologies
+  security_company: true
+- name: Valimail
+  slug: valimail
+  security_company: true
+- name: Vannevar Labs
+  slug: vannevarlabs
+- name: Varda Space
+  slug: vardaspace
+- name: Vast
+  slug: vast
+- name: Vectra AI
+  slug: vectranetworks
+  security_company: true
+- name: Veeam
+  slug: veeamsoftware
+- name: Veracode
+  slug: veracode
+  security_company: true
+- name: Verkada
+  slug: verkada
+- name: Virtru
+  slug: virtru
+  security_company: true
+- name: VulnCheck
+  slug: vulncheck
+  security_company: true
+- name: Wiz
+  slug: wizinc
+  security_company: true
+- name: Yubico
+  slug: yubico
+  security_company: true
+- name: Zscaler
+  slug: zscaler
+  security_company: true
+- name: DigiCert
+  slug: digicert
+  security_company: true
+- name: OPSWAT
+  slug: opswat
+  security_company: true
+- name: Automox
+  slug: automox
+  security_company: true
+- name: Veriff
+  slug: veriff
+  security_company: true
+- name: Jumio
+  slug: jumio
+- name: ID.me
+  slug: idme
+  security_company: true
+- name: HYPR
+  slug: hypr
+  security_company: true
+- name: Prove
+  slug: prove
+  security_company: true
+- name: Incode
+  slug: incode
+  security_company: true
+- name: DataGrail
+  slug: datagrail
+  security_company: true
+- name: Opaque Systems
+  slug: opaquesystems
+  security_company: true
+- name: ExtraHop
+  slug: extrahopnetworks
+  security_company: true
+- name: Ivanti
+  slug: a3c41b8b71eff8c4
+  security_company: true
+- name: Dashlane
+  slug: dashlane
+  security_company: true
+- name: Keyfactor
+  slug: keyfactorinc
+  security_company: true
+- name: Blumira
+  slug: blumira
+  security_company: true
+- name: Brinqa
+  slug: brinqa
+  security_company: true
+- name: Netcraft
+  slug: netcraft
+  security_company: true
+- name: SafeBreach
+  slug: safebreach
+  security_company: true
+- name: Finite State
+  slug: finitestate
+  security_company: true
+- name: SonicWall
+  slug: sonicwall
+  security_company: true
+- name: JFrog
+  slug: jfrog
+- name: Accenture Federal Services
+  slug: accenturefederalservices
+- name: Trace3
+  slug: trace3
+- name: Coalition
+  slug: coalition
+lever:
+- name: Agile Defense
+  slug: agile-defense
+- name: Anchorage Digital
+  slug: anchorage
+- name: Apollo Research
+  slug: apolloresearch
+  security_company: true
+- name: CesiumAstro
+  slug: CesiumAstro
+- name: Coalfire
+  slug: coalfire
+  security_company: true
+- name: Emerson Collective
+  slug: emersoncollective
+- name: EP Wealth Advisors
+  slug: epwealth
+- name: Epoch AI
+  slug: epoch-ai
+  security_company: true
+- name: Hermeus
+  slug: hermeus
+- name: Immuta
+  slug: immuta
+  security_company: true
+- name: Ketch
+  slug: Ketch
+  security_company: true
+- name: Magnet Forensics
+  slug: magnetforensics
+  security_company: true
+- name: METR
+  slug: metr
+  security_company: true
+- name: Palantir
+  slug: palantir
+- name: Redhorse
+  slug: redhorsecorp
+- name: Saviynt
+  slug: saviynt
+  security_company: true
+- name: Secure Code Warrior
+  slug: securecodewarrior
+  security_company: true
+- name: Sonatype
+  slug: sonatype
+  security_company: true
+- name: StackHawk
+  slug: stackhawk
+  security_company: true
+- name: Sysdig
+  slug: sysdig
+  security_company: true
+- name: Tevora
+  slug: tevora
+  security_company: true
+- name: Very Good Security
+  slug: verygoodsecurity
+  security_company: true
+- name: Zimperium
+  slug: zimperium
+  security_company: true
+- name: Anomali
+  slug: anomali
+  security_company: true
+- name: Twingate
+  slug: twingate
+  security_company: true
+- name: WatchGuard
+  slug: watchguard
+  security_company: true
+- name: BlueCat
+  slug: bluecatnetworks
+- name: Avertium
+  slug: avertium
+  security_company: true
+ashby:
+- name: 1Password
+  slug: 1password
+  security_company: true
+- name: Abnormal AI
+  slug: Abnormal.ai
+  security_company: true
+- name: Airbyte
+  slug: airbyte
+- name: Amplitude
+  slug: amplitude
+- name: Apex Space
+  slug: apex-technology-inc
+- name: Applied Intuition
+  slug: applied
+- name: Armadin
+  slug: armadin
+  security_company: true
+- name: Barnes & Thornburg
+  slug: barnes
+- name: Benchling
+  slug: benchling
+- name: Cartesia
+  slug: cartesia
+- name: Chainalysis
+  slug: chainalysis-careers
+  security_company: true
+- name: Character AI
+  slug: character
+- name: Cohere
+  slug: cohere
+- name: ConductorOne
+  slug: C1
+  security_company: true
+- name: Cowboy Space
+  slug: cowboyspace
+- name: Credal
+  slug: credal
+  security_company: true
+- name: Cribl
+  slug: cribl
+- name: Crogl
+  slug: crogl
+  security_company: true
+- name: Cyberhaven
+  slug: cyberhaven
+  security_company: true
+- name: Cylake
+  slug: cylake-inc
+  security_company: true
+- name: Delinea
+  slug: delinea
+  security_company: true
+- name: depthfirst
+  slug: depthfirst
+  security_company: true
+- name: Doppel
+  slug: doppel
+  security_company: true
+- name: Drata
+  slug: drata
+  security_company: true
+- name: Escape
+  slug: escape
+  security_company: true
+- name: FAR AI
+  slug: far.ai
+  security_company: true
+- name: Gritt Robotics
+  slug: gritt
+- name: HackerOne
+  slug: hackerone
+  security_company: true
+- name: Horizon3.ai
+  slug: horizon3ai
+  security_company: true
+- name: HUMAN Security
+  slug: human
+  security_company: true
+- name: Ibotta
+  slug: ibotta
+- name: Illumio
+  slug: illumio
+  security_company: true
+- name: Kindo
+  slug: kindo
+  security_company: true
+- name: Lambda
+  slug: lambda
+- name: Material Security
+  slug: materialsecurity
+  security_company: true
+- name: Menlo Security
+  slug: menlosecurity
+  security_company: true
+- name: Miro
+  slug: miro
+- name: Nebulock
+  slug: nebulock
+  security_company: true
+- name: Nightfall AI
+  slug: nightfall-ai
+  security_company: true
+- name: Notion
+  slug: notion
+- name: Nudge Security
+  slug: nudgesecurity
+  security_company: true
+- name: Opal Security
+  slug: opal
+  security_company: true
+- name: OpenAI
+  slug: openai
+- name: Outtake
+  slug: outtake
+  security_company: true
+- name: Perplexity
+  slug: perplexity
+- name: Persona
+  slug: persona
+- name: Plaid
+  slug: plaid
+- name: Prophet Security
+  slug: prophet-security
+  security_company: true
+- name: Ramp
+  slug: ramp
+- name: Reach Security
+  slug: reach
+  security_company: true
+- name: Redis
+  slug: redis
+- name: REGENT
+  slug: regent
+- name: Sardine
+  slug: sardine
+  security_company: true
+- name: Saronic
+  slug: saronic
+- name: Secureframe
+  slug: secureframe
+  security_company: true
+- name: Semgrep
+  slug: semgrep
+  security_company: true
+- name: Semperis
+  slug: semperis
+  security_company: true
+- name: SentiLink
+  slug: sentilink
+- name: Sentra
+  slug: sentra
+  security_company: true
+- name: Sift
+  slug: sift
+  security_company: true
+- name: Skyflow
+  slug: skyflow
+  security_company: true
+- name: Snowflake
+  slug: snowflake
+- name: Snyk
+  slug: snyk
+  security_company: true
+- name: Socure
+  slug: socure
+  security_company: true
+- name: Sublime Security
+  slug: sublime-security
+  security_company: true
+- name: Teleport
+  slug: goteleport
+  security_company: true
+- name: TENEX.AI
+  slug: tenex
+  security_company: true
+- name: Tracebit
+  slug: tracebit
+  security_company: true
+- name: TRM Labs
+  slug: trm-labs
+  security_company: true
+- name: Vanta
+  slug: vanta
+  security_company: true
+- name: WorkOS
+  slug: workos
+  security_company: true
+- name: Webflow
+  slug: webflow
+- name: Zapier
+  slug: zapier
+- name: Flashpoint
+  slug: flashpoint.io
+  security_company: true
+- name: Blackpoint Cyber
+  slug: Blackpoint Cyber
+  security_company: true
+- name: Contrast Security
+  slug: contrast-security
+  security_company: true
+- name: UpGuard
+  slug: upguard
+  security_company: true
+- name: Ethyca
+  slug: ethyca
+  security_company: true
+- name: Evervault
+  slug: evervault
+  security_company: true
+- name: WitnessAI
+  slug: witnessai
+  security_company: true
+- name: Hoxhunt
+  slug: hoxhunt
+  security_company: true
+- name: Immersive Labs
+  slug: immersivelabs
+  security_company: true
+- name: Infisical
+  slug: infisical
+  security_company: true
+- name: Doppler
+  slug: doppler
+  security_company: true
+- name: Safety CLI
+  slug: safety
+  security_company: true
+- name: Middesk
+  slug: middesk
+- name: Footprint
+  slug: footprint
+- name: Optro
+  slug: optro
+- name: Fireworks AI
+  slug: fireworks
+- name: Marqeta
+  slug: marqeta-inc
+- name: Temporal Technologies
+  slug: temporal
+- name: Sophos
+  slug: sophos
+  security_company: true
+- name: Arkose Labs
+  slug: arkoselabs
+  security_company: true
+- name: Shield AI
+  slug: shield
+workday:
+- name: Arctic Wolf
+  tenant: arcticwolf
+  instance: wd1
+  board: External
+  security_company: true
+- name: Booz Allen Hamilton
+  tenant: bah
+  instance: wd1
+  board: BAH_Jobs
+- name: Capital One
+  tenant: capitalone
+  instance: wd12
+  board: Capital_One
+- name: CrowdStrike
+  tenant: crowdstrike
+  instance: wd5
+  board: crowdstrikecareers
+  security_company: true
+- name: Draper
+  tenant: draper
+  instance: wd5
+  board: Draper_Careers
+- name: F5
+  tenant: ffive
+  instance: wd5
+  board: f5jobs
+- name: GDIT
+  tenant: gdit
+  instance: wd5
+  board: External_Career_Site
+- name: GDIT
+  tenant: gdit
+  instance: wd5
+  board: GDIT_EarlyTalent
+- name: Intel
+  tenant: intel
+  instance: wd1
+  board: External
+- name: KBR
+  tenant: kbr
+  instance: wd5
+  board: KBR_Careers
+- name: Leidos
+  tenant: leidos
+  instance: wd5
+  board: External
+- name: Mastercard
+  tenant: mastercard
+  instance: wd1
+  board: CorporateCareers
+- name: Motorola Solutions
+  tenant: motorolasolutions
+  instance: wd5
+  board: Careers
+- name: Nightwing
+  tenant: nwis
+  instance: wd12
+  board: NW
+  security_company: true
+- name: Northrop Grumman
+  tenant: ngc
+  instance: wd1
+  board: northrop_grumman_external_site
+- name: Optiv
+  tenant: optiv
+  instance: wd5
+  board: Optiv_Careers
+  security_company: true
+- name: Palo Alto Networks
+  tenant: paloaltonetworks
+  instance: wd5
+  board: panwexternalcareers
+  security_company: true
+- name: Parsons
+  tenant: parsons
+  instance: wd5
+  board: Search
+- name: Proofpoint
+  tenant: proofpoint
+  instance: wd5
+  board: proofpointcareers
+  security_company: true
+- name: Qualys
+  tenant: qualys
+  instance: wd5
+  board: Careers
+  security_company: true
+- name: ReliaQuest
+  tenant: reliaquest
+  instance: wd5
+  board: ReliaQuest_Careers
+  security_company: true
+- name: SailPoint
+  tenant: sailpoint
+  instance: wd1
+  board: SailPoint
+  security_company: true
+- name: Salesforce
+  tenant: salesforce
+  instance: wd12
+  board: External_Career_Site
+- name: Sierra Nevada Corporation
+  tenant: snc
+  instance: wd1
+  board: SNC_External_Career_Site
+- name: Trend Micro
+  tenant: trendmicro
+  instance: wd3
+  board: External
+  security_company: true
+- name: U.S. Bank
+  tenant: usbank
+  instance: wd1
+  board: US_Bank_Careers
+- name: Visa
+  tenant: visa
+  instance: wd5
+  board: Visa
+- name: Zoom
+  tenant: zoom
+  instance: wd5
+  board: zoom
+- name: Rapid7
+  tenant: mymoose
+  instance: wd1
+  board: careers
+  security_company: true
+- name: Forcepoint
+  tenant: forcepoint
+  instance: wd1
+  board: external-careers
+  security_company: true
+- name: Trellix
+  tenant: trellix
+  instance: wd1
+  board: EnterpriseCareers
+  security_company: true
+- name: Bitsight
+  tenant: bitsight
+  instance: wd1
+  board: Bitsight
+  security_company: true
+- name: Entrust
+  tenant: entrust
+  instance: wd1
+  board: EntrustCareers
+  security_company: true
+- name: Everfox
+  tenant: evergreenix
+  instance: wd1
+  board: external-careers2
+  security_company: true
+- name: ESET
+  tenant: eset
+  instance: wd3
+  board: ESET_External
+  security_company: true
+- name: Jamf
+  tenant: jamfsoftware
+  instance: wd1
+  board: Jamf
+- name: Flexera
+  tenant: flexerasoftware
+  instance: wd1
+  board: FlexeraSoftware
+- name: Boeing
+  tenant: boeing
+  instance: wd1
+  board: EXTERNAL_CAREERS
+- name: Boeing
+  tenant: boeing
+  instance: wd1
+  board: INTERN
+- name: Amentum
+  tenant: pae
+  instance: wd1
+  board: Amentum_Careers
+- name: Guidehouse
+  tenant: guidehouse
+  instance: wd1
+  board: External
+- name: Aerospace Corporation
+  tenant: aero
+  instance: wd5
+  board: External
+- name: AeroVironment
+  tenant: avav
+  instance: wd1
+  board: AVAV
+- name: Wells Fargo
+  tenant: wf
+  instance: wd1
+  board: WellsFargoJobs
+- name: Fidelity Investments
+  tenant: fmr
+  instance: wd1
+  board: FidelityCareers
+- name: Vanguard
+  tenant: vanguard
+  instance: wd5
+  board: vanguard_external
+- name: BlackRock
+  tenant: blackrock
+  instance: wd1
+  board: BlackRock_Professional
+- name: Northern Trust
+  tenant: ntrs
+  instance: wd1
+  board: northerntrust
+- name: CVS Health
+  tenant: cvshealth
+  instance: wd1
+  board: CVS_Health_Careers
+- name: The Cigna Group
+  tenant: cigna
+  instance: wd5
+  board: cignacareers
+- name: Walmart
+  tenant: walmart
+  instance: wd504
+  board: WalmartExternal
+- name: Target
+  tenant: target
+  instance: wd5
+  board: targetcareers
+- name: The Home Depot
+  tenant: homedepot
+  instance: wd5
+  board: CareerDepot
+- name: Nike
+  tenant: nike
+  instance: wd1
+  board: nke
+- name: AT&T
+  tenant: att
+  instance: wd1
+  board: ATTGeneral
+- name: T-Mobile
+  tenant: tmobile
+  instance: wd1
+  board: External
+- name: Comcast
+  tenant: comcast
+  instance: wd115
+  board: Comcast_Careers
+- name: Duke Energy
+  tenant: dukeenergy
+  instance: wd1
+  board: Search
+- name: Allstate
+  tenant: allstate
+  instance: wd5
+  board: allstate_careers
+- name: PNC
+  tenant: pnc
+  instance: wd5
+  board: External
+- name: Truist
+  tenant: truist
+  instance: wd1
+  board: Careers
+- name: Travelers
+  tenant: travelers
+  instance: wd5
+  board: External
+- name: Argonne National Laboratory
+  tenant: argonne
+  instance: wd1
+  board: Argonne_Careers
+- name: HP Inc
+  tenant: hp
+  instance: wd5
+  board: ExternalCareerSite
+- name: National Laboratory of the Rockies
+  tenant: nrel
+  instance: wd5
+  board: NLR
+- name: Software Engineering Institute
+  tenant: cmu
+  instance: wd115
+  board: SEI
+- name: Bank of America
+  tenant: ghr
+  instance: wd1
+  board: Lateral-US
+- name: PwC
+  tenant: pwc
+  instance: wd3
+  board: US_Entry_Level_Careers
+- name: PwC
+  tenant: pwc
+  instance: wd3
+  board: US_Experienced_Careers
+- name: DXC Technology
+  tenant: dxctechnology
+  instance: wd1
+  board: DXCJobs
+- name: Federal Reserve System
+  tenant: rb
+  instance: wd5
+  board: FRS
+- name: Kyndryl
+  tenant: kyndryl
+  instance: wd5
+  board: KyndrylEarlyCareers
+- name: Kyndryl
+  tenant: kyndryl
+  instance: wd5
+  board: KyndrylProfessionalCareers
+- name: Protiviti
+  tenant: roberthalf
+  instance: wd1
+  board: ProtivitiNA
+- name: Regions Bank
+  tenant: regions
+  instance: wd5
+  board: Regions_Careers
+- name: TD Bank
+  tenant: td
+  instance: wd3
+  board: TD_Bank_Careers
+- name: Unisys
+  tenant: unisys
+  instance: wd5
+  board: External
+- name: Arete
+  tenant: areteir
+  instance: wd1
+  board: Arete-Careers
+  security_company: true
+- name: CDW
+  tenant: cdw
+  instance: wd5
+  board: Careers
+- name: Ally
+  tenant: ally
+  instance: wd1
+  board: Ally
+- name: Fannie Mae
+  tenant: fanniemae
+  instance: wd1
+  board: FannieMaeCareers
+- name: Fifth Third
+  tenant: fifththird
+  instance: wd5
+  board: 53careers
+- name: Freddie Mac
+  tenant: freddiemac
+  instance: wd5
+  board: External
+- name: KeyBank
+  tenant: keybank
+  instance: wd5
+  board: External_Career_Site
+- name: Nationwide
+  tenant: nationwide
+  instance: wd1
+  board: Nationwide_Career
+- name: Prudential
+  tenant: pru
+  instance: wd5
+  board: Careers
+- name: Synchrony
+  tenant: synchronyfinancial
+  instance: wd5
+  board: careers
+- name: The Hartford
+  tenant: thehartford
+  instance: wd5
+  board: Careers_External
+- name: USAA
+  tenant: usaa
+  instance: wd1
+  board: USAAJOBSWD
+- name: Autodesk
+  tenant: autodesk
+  instance: wd1
+  board: Ext
+- name: Broadcom
+  tenant: broadcom
+  instance: wd1
+  board: External_Career
+- name: Cardinal Health
+  tenant: cardinalhealth
+  instance: wd1
+  board: EXT
+- name: Elevance Health
+  tenant: elevancehealth
+  instance: wd1
+  board: ANT
+- name: Equinix
+  tenant: equinix
+  instance: wd1
+  board: External
+- name: Humana
+  tenant: humana
+  instance: wd5
+  board: Humana_External_Career_Site
+- name: Johnson & Johnson
+  tenant: jj
+  instance: wd5
+  board: JJ
+- name: McKesson
+  tenant: mckesson
+  instance: wd3
+  board: External_Careers
+- name: Medtronic
+  tenant: medtronic
+  instance: wd1
+  board: MedtronicCareers
+- name: Merck
+  tenant: msd
+  instance: wd5
+  board: SearchJobs
+- name: Pfizer
+  tenant: pfizer
+  instance: wd1
+  board: PfizerCareers
+- name: Rackspace
+  tenant: rackspace
+  instance: wd1
+  board: External
+- name: Red Hat
+  tenant: redhat
+  instance: wd5
+  board: jobs
+- name: Workday
+  tenant: workday
+  instance: wd5
+  board: Workday

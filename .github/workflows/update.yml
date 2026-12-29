@@ -1,0 +1,59 @@
+name: Find jobs
+
+on:
+  schedule:
+    # Wakes every 30 minutes; the first step stops unless the 7 am or 6 pm
+    # Pacific slot is waiting. GitHub can start scheduled runs hours late, so
+    # one cron line per slot is not reliable.
+    - cron: "11,41 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["agent/**", "tests/**", "config.yml", "companies.yml", "requirements.txt", ".github/workflows/**"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: find-jobs
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r requirements.txt
+      - name: Is a slot due?
+        id: clock
+        run: python -m agent.run --due
+      - name: Tests
+        if: steps.clock.outputs.due == 'true' || github.event_name != 'schedule'
+        run: python -m unittest discover -s tests
+      - name: Search
+        if: steps.clock.outputs.due == 'true' || github.event_name != 'schedule'
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          PYTHONUNBUFFERED: "1"
+        run: python -m agent.run
+      - name: Publish
+        if: steps.clock.outputs.due == 'true' || github.event_name != 'schedule'
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md data/jobs.json data/state.json
+          git diff --staged --quiet && exit 0
+          git commit -qm "Update job list"
+          auth="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)"
+          git -c http.https://github.com/.extraheader="$auth" pull -q --rebase origin main
+          git -c http.https://github.com/.extraheader="$auth" push -q origin HEAD:main

@@ -1,0 +1,24 @@
+# When to run, in local time. The workflow wakes every 30 minutes and does the
+# full search once per slot, because GitHub often starts scheduled jobs late.
+timezone: America/Los_Angeles
+slots: ["07:00", "18:00"]
+
+# Jobs asking for more than this many years are dropped.
+max_years: 2
+include_internships: false
+keep_closed_days: 30
+
+# Second source: the public list this project is modelled on. Set to "" to turn off.
+feed_url: https://raw.githubusercontent.com/HackedRico/2027-cyber-jobs/main/listings.json
+
+# Fit score, 1 to 3 stars. A title match sets the stars.
+# Three or more skill words in the job description add one star.
+fit:
+  three_stars: [application security, appsec, product security, prodsec, offensive, penetration, pentest, red team, devsecops, vulnerability, software security, secure code]
+  two_stars: [security engineer, cybersecurity engineer, cyber security engineer, cloud security, ai security, security software, security research, detection, infrastructure security, platform security, security analyst, cybersecurity analyst]
+  skills: [burp, sast, dast, fortify, webinspect, owasp, trivy, ci/cd, threat model, code review, semgrep, python, penetration test, api security]
+
+# Optional. Used only when the repo has an ANTHROPIC_API_KEY secret.
+reader:
+  model: claude-haiku-5-5
+  max_per_run: 40
