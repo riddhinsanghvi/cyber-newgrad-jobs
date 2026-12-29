@@ -44,7 +44,7 @@ def collect(companies):
         board = f"{kind}:{c.get('slug') or c['tenant'] + '/' + c['board']}"
         try:
             found = sources.READERS[kind](c)
-        except Exception as e:  # one odd board must not stop the other 400
+        except Exception as e:  # one odd board must not stop the others
             print(f"  {board}: {type(e).__name__}: {e}")
             found = None
         for j in found or []:
@@ -55,18 +55,17 @@ def collect(companies):
         return dict(pool.map(one, tasks))
 
 
-def pick(boards, feed, cfg, readings):
+def pick(boards, cfg, readings):
     """Apply the rules. Returns {key: row} for every job that belongs on the list."""
     raw = {sources.job_key(j["url"]): j for found in boards.values() for j in found or []}
     chosen, why = {}, {}
-    from_feed = {sources.job_key(r["url"]): r for r in feed or []}
     asked = 0
     for key, j in raw.items():
         kind, reason = filters.judge(j, cfg["max_years"], cfg["include_internships"])
         if not kind:
             why[reason] = why.get(reason, 0) + 1
             continue
-        if key not in from_feed and reader.enabled():
+        if reader.enabled():
             if key not in readings and asked < cfg["reader"]["max_per_run"]:
                 asked += 1
                 verdict = reader.read(j, cfg["reader"], cfg["max_years"])
@@ -76,11 +75,6 @@ def pick(boards, feed, cfg, readings):
                 why["reader"] = why.get("reader", 0) + 1
                 continue
         chosen[key] = {**j, "level": kind}
-    for key, r in from_feed.items():
-        if key not in chosen:
-            # When we also read this posting ourselves, use its description for the flags.
-            seen = raw.get(key, {})
-            chosen[key] = {**r, "board": "feed", "description": seen.get("description", "")}
     print(f"postings read {len(raw)}, rejected {why}, asked Claude about {asked}")
 
     rows = {}
@@ -89,12 +83,12 @@ def pick(boards, feed, cfg, readings):
         rows[key] = {"key": key, "company": j["company"].strip(), "title": j["title"].strip(), "location": j["location"],
                      "url": j["url"], "level": j["level"], "category": filters.category(j["title"]),
                      "stars": filters.fit(j["title"], j.get("description"), cfg["fit"]),
-                     "clearance": marks["clearance"] or j.get("clearance", False),
+                     "clearance": marks["clearance"],
                      "no_sponsorship": marks["no_sponsorship"], "posted": j.get("posted") or "", "board": j["board"]}
     return rows, set(raw)
 
 
-def merge(old, rows, raw_keys, boards, feed, now, keep_days, still_open=sources.workday_open):
+def merge(old, rows, raw_keys, boards, now, keep_days, still_open=sources.workday_open):
     """Compare with last time: add what is new, close what is gone."""
     today, result = now.date().isoformat(), []
     before = {j["key"]: j for j in old}
@@ -109,8 +103,8 @@ def merge(old, rows, raw_keys, boards, feed, now, keep_days, still_open=sources.
             continue
         if key in raw_keys:
             continue  # still posted, but it no longer passes the rules
-        answered = feed is not None if j["board"] == "feed" else bool(boards.get(j["board"]))
-        if j["board"] not in boards and j["board"] != "feed":
+        answered = bool(boards.get(j["board"]))
+        if j["board"] not in boards:
             answered = True  # the company was removed from companies.yml
         elif answered and j["board"].startswith("workday:") and still_open(j["url"]):
             answered = False
@@ -135,19 +129,20 @@ def main():
         return
 
     boards = collect(yaml.safe_load((ROOT / "companies.yml").read_text()))
-    feed = sources.read_feed(cfg["feed_url"], cfg["include_internships"]) if cfg["feed_url"] else None
     failed = sorted(b for b, found in boards.items() if found is None)
-    print(f"boards answered {len(boards) - len(failed)} of {len(boards)}, feed rows {len(feed or [])}")
-    if len(failed) > len(boards) / 2 and not feed:
+    print(f"boards answered {len(boards) - len(failed)} of {len(boards)}")
+    print("no answer:", ", ".join(failed))
+    if len(failed) > len(boards) / 2:
         sys.exit("Most sites did not answer. Keeping the last good list.")
 
     readings = state.get("readings", {})
-    rows, raw_keys = pick(boards, feed, cfg, readings)
+    rows, raw_keys = pick(boards, cfg, readings)
     old = load(JOBS, [])
-    jobs = merge(old, rows, raw_keys, boards, feed, now, cfg["keep_closed_days"])
+    jobs = merge(old, rows, raw_keys, boards, now, cfg["keep_closed_days"])
     known = {j["key"] for j in old}
     print(f"on the list {sum(not j.get('closed_on') for j in jobs)}, added this run {len(rows.keys() - known)}")
 
+    JOBS.parent.mkdir(exist_ok=True)
     JOBS.write_text(json.dumps(jobs, indent=1, ensure_ascii=False) + "\n")
     STATE.write_text(json.dumps({"last_run": now.isoformat(timespec="seconds"), "failed_boards": failed,
                                  "readings": {k: v for k, v in readings.items() if k in raw_keys}}, indent=1) + "\n")

@@ -87,7 +87,7 @@ class Merge(unittest.TestCase):
     ROW = {"key": "k", "board": "lever:a", "first_seen": "2026-12-01T07:00", "url": "u"}
 
     def go(self, old, boards, raw=()):
-        return run.merge(old, {}, set(raw), boards, [], self.NOW, 30)
+        return run.merge(old, {}, set(raw), boards, self.NOW, 30)
 
     def test_closes_only_after_two_misses(self):
         once = self.go([self.ROW], {"lever:a": [{}]})

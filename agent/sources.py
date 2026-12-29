@@ -27,6 +27,7 @@ def fetch(url, payload=None):
                             return None
                     return json.loads(body)
                 if r.status_code not in (429, 500, 502, 503, 504):
+                    print(f"  HTTP {r.status_code} {url[:110]}")
                     return None
         except (requests.RequestException, ValueError):
             pass
@@ -146,30 +147,47 @@ def workday_open(url):
     return bool(info) and info.get("canApply", True) is not False
 
 
-READERS = {"greenhouse": greenhouse, "lever": lever, "ashby": ashby, "workday": workday}
-
-
-def read_feed(url, include_internships=False):
-    """The public HackedRico list. Its rows were already checked by that project."""
-    data = fetch(url)
-    if not isinstance(data, list):
+def smartrecruiters(c):
+    api = f"https://api.smartrecruiters.com/v1/companies/{c['slug']}/postings"
+    data = fetch(f"{api}?q=security&country=us&limit=100")
+    if not isinstance(data, dict) or "content" not in data:
         return None
-    kinds = {"newgrad": "newgrad", "earlycareer": "early"}
-    if include_internships:
-        kinds["intern"] = "intern"
     out = []
-    for r in data:
-        # That list also covers general cloud and presales jobs. This one is security only.
-        if isinstance(r, dict) and r.get("category") in ("Cloud Engineering", "Solutions Architecture"):
+    for j in data["content"]:
+        title, spot = j.get("name") or "", j.get("location") or {}
+        if not filters.title_ok(title, c.get("security_company")) or filters.level(title) == "intern":
             continue
-        if not isinstance(r, dict) or r.get("closed") or r.get("type") not in kinds:
-            continue
-        if not all(isinstance(r.get(k), str) for k in ("company", "role", "location", "url")):
-            continue
-        out.append({"company": r["company"], "title": r["role"], "location": r["location"], "url": r["url"],
-                    "level": kinds[r["type"]], "posted": _day(r.get("date_added")),
-                    "clearance": bool(r.get("clearance"))})
+        sections = (((fetch(f"{api}/{j['id']}") or {}).get("jobAd") or {}).get("sections") or {}).values()
+        out.append({"title": title, "location": ", ".join(x for x in (spot.get("city"), spot.get("region"), "United States") if x),
+                    "url": f"https://jobs.smartrecruiters.com/{c['slug']}/{j['id']}", "posted": _day(j.get("releasedDate")),
+                    "description": "\n".join(f"{x.get('title', '')}\n{x.get('text', '')}" for x in sections)})
     return out
+
+
+def amazon(c):
+    out = []
+    for offset in range(0, 500, 100):
+        data = fetch(f"https://www.amazon.jobs/en/search.json?base_query={c['slug']}&country=USA&result_limit=100&offset={offset}&sort=recent")
+        if not isinstance(data, dict) or not isinstance(data.get("jobs"), list):
+            return out or None
+        for j in data["jobs"]:
+            if not str(j.get("job_path", "")).startswith("/"):
+                continue
+            try:
+                posted = datetime.strptime(" ".join((j.get("posted_date") or "").split()), "%B %d, %Y").date().isoformat()
+            except ValueError:
+                posted = ""
+            out.append({"title": j.get("title") or "", "location": f"{j.get('normalized_location') or ''}, United States",
+                        "url": f"https://www.amazon.jobs{j['job_path']}", "posted": posted,
+                        "description": f"{j.get('description') or ''}<br/>Basic qualifications<br/>{j.get('basic_qualifications') or ''}"
+                                       f"<br/>Preferred qualifications<br/>{j.get('preferred_qualifications') or ''}"})
+        if len(data["jobs"]) < 100:
+            break
+    return out
+
+
+READERS = {"greenhouse": greenhouse, "lever": lever, "ashby": ashby, "workday": workday,
+           "smartrecruiters": smartrecruiters, "amazon": amazon}
 
 
 def job_key(url):
