@@ -22,7 +22,7 @@ CYBER = re.compile(
 ENGINEERING = re.compile(r"\b(engineer|developer|researcher|technical staff|analyst)\b", re.I)
 NOT_CYBER = re.compile(
     r"\bsecurity (?:guard|officer|screener|associate, manufacturing)|physical security|public safety|asset protection"
-    r"|(?<!data )loss prevention|industrial security|personnel security|protective|workplace violence|security representative|veterans transition|military development|authentication analyst|\bgsoc\b"
+    r"|(?<!data )loss prevention|industrial security|personnel security|protective|violen(?:t|ce)|security representative|veterans transition|military development|authentication analyst|\bgsoc\b"
     r"|global security operations|social security|national security (?:policy|analyst)|homeland security policy"
     r"|\b(?:sales(?! engineer)|account|marketing|recruit\w*|talent|finance|financial|accounting|payroll|legal|counsel|"
     r"attorney|paralegal|customer success|business development|designer|copywriter|underwrit\w*|claims?|facilities|"

@@ -5,6 +5,8 @@ slots: ["07:00", "18:00"]
 
 # Jobs asking for more than this many years are dropped.
 max_years: 2
+# Postings older than this are usually filled or always-open ads.
+max_age_days: 180
 include_internships: false
 keep_closed_days: 30
 

@@ -29,10 +29,12 @@ def fetch(url, payload=None):
                 if r.status_code not in (429, 500, 502, 503, 504):
                     print(f"  HTTP {r.status_code} {url[:110]}")
                     return None
-        except (requests.RequestException, ValueError):
-            pass
+                why = f"HTTP {r.status_code}"
+        except (requests.RequestException, ValueError) as e:
+            why = type(e).__name__
         if attempt == 0:
             time.sleep(3)
+    print(f"  {why} twice {url[:110]}")
     return None
 
 

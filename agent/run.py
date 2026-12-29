@@ -55,13 +55,16 @@ def collect(companies):
         return dict(pool.map(one, tasks))
 
 
-def pick(boards, cfg, readings):
+def pick(boards, cfg, readings, today):
     """Apply the rules. Returns {key: row} for every job that belongs on the list."""
     raw = {sources.job_key(j["url"]): j for found in boards.values() for j in found or []}
     chosen, why = {}, {}
+    oldest = (today - timedelta(days=cfg["max_age_days"])).isoformat()
     asked = 0
     for key, j in raw.items():
         kind, reason = filters.judge(j, cfg["max_years"], cfg["include_internships"])
+        if kind and j.get("posted") and j["posted"] < oldest:
+            kind, reason = "", "too old"
         if not kind:
             why[reason] = why.get(reason, 0) + 1
             continue
@@ -136,7 +139,7 @@ def main():
         sys.exit("Most sites did not answer. Keeping the last good list.")
 
     readings = state.get("readings", {})
-    rows, raw_keys = pick(boards, cfg, readings)
+    rows, raw_keys = pick(boards, cfg, readings, now.date())
     old = load(JOBS, [])
     jobs = merge(old, rows, raw_keys, boards, now, cfg["keep_closed_days"])
     known = {j["key"] for j in old}
