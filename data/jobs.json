@@ -15,6 +15,51 @@
   "first_seen": "2026-12-29T12:55-08:00"
  },
  {
+  "key": "2b0dc00c-aded-4a7c-a32c-b66b75c6cf6c",
+  "company": "Illumio",
+  "title": "Member of Technical Staff II, Cloud Security",
+  "location": "Sunnyvale, California - HQ, United States",
+  "url": "https://jobs.ashbyhq.com/illumio/2b0dc00c-aded-4a7c-a32c-b66b75c6cf6c",
+  "level": "early",
+  "category": "Cloud and Infrastructure Security",
+  "stars": 2,
+  "clearance": false,
+  "no_sponsorship": false,
+  "posted": "2026-12-10",
+  "board": "ashby:illumio",
+  "first_seen": "2026-12-29T12:57-08:00"
+ },
+ {
+  "key": "32a9021f-3ec8-4dba-a7c0-41ee6658a66a",
+  "company": "Illumio",
+  "title": "Member of Technical Staff II - Architecture",
+  "location": "HQ - Sunnyvale (Office), United States",
+  "url": "https://jobs.ashbyhq.com/illumio/32a9021f-3ec8-4dba-a7c0-41ee6658a66a",
+  "level": "early",
+  "category": "Engineering at a security company",
+  "stars": 1,
+  "clearance": false,
+  "no_sponsorship": false,
+  "posted": "2026-12-16",
+  "board": "ashby:illumio",
+  "first_seen": "2026-12-29T12:57-08:00"
+ },
+ {
+  "key": "6c85c68b-214e-406e-9b08-663b4c1d493a",
+  "company": "Illumio",
+  "title": "Member of Technical Staff II - Cloud Security",
+  "location": "HQ - Sunnyvale (Office), United States",
+  "url": "https://jobs.ashbyhq.com/illumio/6c85c68b-214e-406e-9b08-663b4c1d493a",
+  "level": "early",
+  "category": "Cloud and Infrastructure Security",
+  "stars": 2,
+  "clearance": false,
+  "no_sponsorship": false,
+  "posted": "2026-07-13",
+  "board": "ashby:illumio",
+  "first_seen": "2026-12-29T12:57-08:00"
+ },
+ {
   "key": "bc878e2a-b544-4d66-9f2a-8fd0879e90f7",
   "company": "Benchling",
   "title": "Security Response Engineer",
@@ -42,21 +87,6 @@
   "no_sponsorship": false,
   "posted": "2026-08-26",
   "board": "ashby:sentry",
-  "first_seen": "2026-12-29T12:55-08:00"
- },
- {
-  "key": "f50a8575-731e-4ce2-94c8-e28fb82adfb0",
-  "company": "OpenAI",
-  "title": "Technical Threat Investigator (Violent Activities)",
-  "location": "New York City, United States; San Francisco, United States",
-  "url": "https://jobs.ashbyhq.com/openai/f50a8575-731e-4ce2-94c8-e28fb82adfb0",
-  "level": "early",
-  "category": "Threat Intelligence",
-  "stars": 1,
-  "clearance": false,
-  "no_sponsorship": false,
-  "posted": "2026-12-21",
-  "board": "ashby:openai",
   "first_seen": "2026-12-29T12:55-08:00"
  },
  {
@@ -90,21 +120,6 @@
   "first_seen": "2026-12-29T12:55-08:00"
  },
  {
-  "key": "gh:5838068004",
-  "company": "Two Six Technologies",
-  "title": "Junior Software Developer",
-  "location": "Aurora, Colorado; Herndon, Virginia",
-  "url": "https://job-boards.greenhouse.io/twosixtechnologies/jobs/5838068004",
-  "level": "early",
-  "category": "Engineering at a security company",
-  "stars": 1,
-  "clearance": true,
-  "no_sponsorship": false,
-  "posted": "2026-03-30",
-  "board": "greenhouse:twosixtechnologies",
-  "first_seen": "2026-12-29T12:55-08:00"
- },
- {
   "key": "gh:6303357004",
   "company": "Two Six Technologies",
   "title": "Vulnerability Researcher",
@@ -117,21 +132,6 @@
   "no_sponsorship": false,
   "posted": "2026-12-28",
   "board": "greenhouse:twosixtechnologies",
-  "first_seen": "2026-12-29T12:55-08:00"
- },
- {
-  "key": "gh:6324471003",
-  "company": "Praetorian",
-  "title": "Offensive Security Engineer",
-  "location": "Remote within the United States",
-  "url": "https://job-boards.greenhouse.io/praetorian/jobs/6324471003",
-  "level": "early",
-  "category": "Offensive Security",
-  "stars": 3,
-  "clearance": false,
-  "no_sponsorship": false,
-  "posted": "2025-01-30",
-  "board": "greenhouse:praetorian",
   "first_seen": "2026-12-29T12:55-08:00"
  },
  {
@@ -297,21 +297,6 @@
   "no_sponsorship": false,
   "posted": "2026-12-16",
   "board": "greenhouse:flexport",
-  "first_seen": "2026-12-29T12:55-08:00"
- },
- {
-  "key": "gh:8564158002",
-  "company": "SpaceX",
-  "title": "Security Software Engineer - Top Secret Clearance",
-  "location": "Hawthorne, CA",
-  "url": "https://job-boards.greenhouse.io/spacex/jobs/8564158002",
-  "level": "early",
-  "category": "Security Engineering",
-  "stars": 3,
-  "clearance": true,
-  "no_sponsorship": false,
-  "posted": "2026-05-26",
-  "board": "greenhouse:spacex",
   "first_seen": "2026-12-29T12:55-08:00"
  },
  {
