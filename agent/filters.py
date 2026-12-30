@@ -4,7 +4,7 @@ import re
 
 SENIOR = re.compile(
     r"\b(senior|sr|snr|staff|principal|lead|leader|manager|mgr|director|vp|avp|president|head|chief|"
-    r"distinguished|fellow|expert|supervisor|partner|executive|iii|iv|v|l[3-7]|"
+    r"distinguished|fellow|expert|supervisor|sme|partner|executive|iii|iv|v|l[3-7]|"
     r"(?:engineer|analyst|consultant|specialist|tier|level)\s+[3-6]|2\s*(?:/|or)\s*3)\b", re.I)
 SENIOR_OK = re.compile(r"member of (?:the )?technical staff|associate staff", re.I)
 INTERN = re.compile(r"\b(intern|interns|internship|internships|co-?op|summer (?:analyst|associate)|student trainee)\b", re.I)
