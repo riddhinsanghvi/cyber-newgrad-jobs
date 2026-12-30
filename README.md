@@ -8,7 +8,7 @@ US cybersecurity jobs for new graduates and people with 0 to 2 years of experien
 
 <!-- JOBS_START -->
 
-**5** new grad · **94** early career · **3** new since yesterday · **2,913** company job boards read · last checked Dec 30, 2026 at 09:15 PST
+**5** new grad · **93** early career · **3** new since yesterday · **2,913** company job boards read · last checked Dec 30, 2026 at 14:55 PST
 
 ## New since yesterday (3)
 
@@ -28,7 +28,7 @@ US cybersecurity jobs for new graduates and people with 0 to 2 years of experien
 | ★ | NVIDIA | Research Scientist, AI and Systems Security - PhD New College Grad 2026<br><sub>AI Security</sub> | US, MA, Westford; US, CA, Santa Clara | Nov 25 | <a href="https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-MA-Westford/Research-Scientist--AI-and-Systems-Security---PhD-New-College-Grad-2026_JR2025894">Apply</a> |
 | ★ | Charles River Associates | (2027 Bachelor's/Master's graduates) Cyber &amp; Forensic Technology Consulting Analyst/Associate<br><sub>Forensics</sub> | Boston, MA, United States; Chicago, IL, United States; Dallas, Texas, United States; Ne... | Jul 14 | <a href="https://job-boards.greenhouse.io/charlesriverassociates/jobs/8053945">Apply</a> |
 
-## Early career (94)
+## Early career (93)
 
 | Fit | Company | Role | Location | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
@@ -44,7 +44,6 @@ US cybersecurity jobs for new graduates and people with 0 to 2 years of experien
 | ★★★ | SpaceX | Software Security Engineer, Identity and Access (Starlink) 🇺🇸<br><sub>AppSec and Product Security</sub> | Hawthorne, CA; Redmond, WA | Dec 2 | <a href="https://job-boards.greenhouse.io/spacex/jobs/8969418002">Apply</a> <a href="https://job-boards.greenhouse.io/spacex/jobs/8969430002">2</a> |
 | ★★★ | SpaceX | Software Security Engineer, Infrastructure (Starlink) 🇺🇸<br><sub>AppSec and Product Security</sub> | Hawthorne, CA; Redmond, WA | Dec 2 | <a href="https://job-boards.greenhouse.io/spacex/jobs/8969453002">Apply</a> <a href="https://job-boards.greenhouse.io/spacex/jobs/8969471002">2</a> |
 | ★★★ | Lumos | IT Security Analyst<br><sub>Security Engineering</sub> | United States of America (USA), Remote | Nov 23 | <a href="https://job-boards.greenhouse.io/lumosfiber/jobs/5493128008">Apply</a> |
-| ★★★ | Alpaca | Digital Assets Security Engineer<br><sub>Security Engineering</sub> | Remote - Americas | Nov 23 | <a href="https://job-boards.greenhouse.io/alpaca/jobs/6267351004">Apply</a> |
 | ★★★ | Accenture Federal Services | DevSecOps Analyst 🇺🇸 🚫<br><sub>AppSec and Product Security</sub> | Herndon, VA | Nov 20 | <a href="https://job-boards.greenhouse.io/accenturefederalservices/jobs/4706989006">Apply</a> |
 | ★★★ | The Trade Desk | Cybersecurity Software Engineer II<br><sub>Security Engineering</sub> | Bellevue; Boston; New York; Ventura | Nov 20 | <a href="https://job-boards.greenhouse.io/thetradedesk/jobs/5298122007">Apply</a> |
 | ★★★ | Snorkel AI | Research Scientist, Open Benchmarks Red Team<br><sub>Offensive Security</sub> | New York City, NY (Hybrid); San Francisco, CA (Hybrid) | Nov 13 | <a href="https://job-boards.greenhouse.io/snorkelai/jobs/6260926004">Apply</a> |
@@ -126,6 +125,14 @@ US cybersecurity jobs for new graduates and people with 0 to 2 years of experien
 | ★ | Charles River Associates | Associate/Cyber Incident Response eDiscovery (Forensic Services practice)<br><sub>SOC and Detection</sub> | Boston, MA, United States; Chicago, IL, United States; Dallas, Texas, United States; Ne... | Sep 16 | <a href="https://job-boards.greenhouse.io/charlesriverassociates/jobs/8189911">Apply</a> |
 | ★ | Charles River Associates | Consulting Associate/Cyber Incident Response eDiscovery (Forensic Services practice)<br><sub>SOC and Detection</sub> | Boston, MA, United States; Chicago, IL, United States; Dallas, Texas, United States; Ne... | Sep 16 | <a href="https://job-boards.greenhouse.io/charlesriverassociates/jobs/8189933">Apply</a> |
 | ★ | Accenture Federal Services | Cybersecurity Incident Response Triage Analyst 🇺🇸 🚫<br><sub>SOC and Detection</sub> | Arlington, VA | Aug 11 | <a href="https://job-boards.greenhouse.io/accenturefederalservices/jobs/4704329006">Apply</a> |
+
+<details><summary>Closed recently (1)</summary>
+
+| Company | Role | Closed |
+| --- | --- | --- |
+| Alpaca | Digital Assets Security Engineer | 2026-12-30 |
+
+</details>
 
 <!-- JOBS_END -->
 

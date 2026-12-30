@@ -598,7 +598,8 @@
   "posted": "2026-11-23",
   "board": "greenhouse:alpaca",
   "first_seen": "2026-12-29T17:43-08:00",
-  "misses": 1
+  "misses": 1,
+  "closed_on": "2026-12-30"
  },
  {
   "key": "gh:6303357004",
