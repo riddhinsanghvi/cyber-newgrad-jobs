@@ -30,6 +30,21 @@
   "first_seen": "2026-12-29T12:57-08:00"
  },
  {
+  "key": "2cd92fa3-40fb-4ae8-8979-e62306ae7d40",
+  "company": "Sevenai",
+  "title": "Security Analyst - Tier 2",
+  "location": "Boston, MA, United States",
+  "url": "https://jobs.ashbyhq.com/sevenai/2cd92fa3-40fb-4ae8-8979-e62306ae7d40",
+  "level": "early",
+  "category": "Security Engineering",
+  "stars": 2,
+  "clearance": false,
+  "no_sponsorship": false,
+  "posted": "2026-08-26",
+  "board": "ashby:sevenai",
+  "first_seen": "2026-12-29T17:43-08:00"
+ },
+ {
   "key": "32a9021f-3ec8-4dba-a7c0-41ee6658a66a",
   "company": "Illumio",
   "title": "Member of Technical Staff II - Architecture",
@@ -43,6 +58,21 @@
   "posted": "2026-12-16",
   "board": "ashby:illumio",
   "first_seen": "2026-12-29T12:57-08:00"
+ },
+ {
+  "key": "42f140f6-8eab-49f4-bdb1-5091c1d6f4e2",
+  "company": "Amplitude",
+  "title": "Security Engineer II",
+  "location": "San Francisco , United States",
+  "url": "https://jobs.ashbyhq.com/amplitude/42f140f6-8eab-49f4-bdb1-5091c1d6f4e2",
+  "level": "early",
+  "category": "Security Engineering",
+  "stars": 2,
+  "clearance": false,
+  "no_sponsorship": false,
+  "posted": "2026-12-14",
+  "board": "ashby:amplitude",
+  "first_seen": "2026-12-29T17:43-08:00"
  },
  {
   "key": "6c85c68b-214e-406e-9b08-663b4c1d493a",
@@ -60,6 +90,21 @@
   "first_seen": "2026-12-29T12:57-08:00"
  },
  {
+  "key": "a561fff8-aa38-4a5d-8b29-66c191f7328e",
+  "company": "Applied",
+  "title": "Cybersecurity Software Engineer - New Grad (2027)",
+  "location": "Sunnyvale, United States",
+  "url": "https://jobs.ashbyhq.com/applied/a561fff8-aa38-4a5d-8b29-66c191f7328e",
+  "level": "newgrad",
+  "category": "Security Engineering",
+  "stars": 2,
+  "clearance": false,
+  "no_sponsorship": false,
+  "posted": "2026-09-02",
+  "board": "ashby:applied",
+  "first_seen": "2026-12-29T17:43-08:00"
+ },
+ {
   "key": "dc1e73a4-3cb8-4269-82b5-fdc6495b7e83",
   "company": "Sentry",
   "title": "Security Engineer, Application Security",
@@ -73,6 +118,36 @@
   "posted": "2026-08-26",
   "board": "ashby:sentry",
   "first_seen": "2026-12-29T12:55-08:00"
+ },
+ {
+  "key": "fe1d3543-ed81-4d64-bf14-e5bbadf5cb00",
+  "company": "Tenex",
+  "title": "Cybersecurity Analyst",
+  "location": "Kansas City, MO SOC, United States",
+  "url": "https://jobs.ashbyhq.com/tenex/fe1d3543-ed81-4d64-bf14-e5bbadf5cb00",
+  "level": "early",
+  "category": "Security Engineering",
+  "stars": 2,
+  "clearance": false,
+  "no_sponsorship": false,
+  "posted": "2026-11-27",
+  "board": "ashby:tenex",
+  "first_seen": "2026-12-29T17:43-08:00"
+ },
+ {
+  "key": "gh:4507989009",
+  "company": "Mach Industries",
+  "title": "Security Engineer",
+  "location": "Huntington Beach, California, United States",
+  "url": "https://job-boards.greenhouse.io/machindustries/jobs/4507989009",
+  "level": "early",
+  "category": "Security Engineering",
+  "stars": 2,
+  "clearance": true,
+  "no_sponsorship": true,
+  "posted": "2026-11-15",
+  "board": "greenhouse:machindustries",
+  "first_seen": "2026-12-29T17:43-08:00"
  },
  {
   "key": "gh:4546977009",
@@ -255,6 +330,36 @@
   "first_seen": "2026-12-29T16:25-08:00"
  },
  {
+  "key": "gh:5280086007",
+  "company": "Clarity Innovations",
+  "title": "Junior Reverse Engineering/Vulnerability Research Engineer",
+  "location": "Columbus, OH",
+  "url": "https://job-boards.greenhouse.io/clarityinnovates/jobs/5280086007",
+  "level": "early",
+  "category": "Offensive Security",
+  "stars": 3,
+  "clearance": false,
+  "no_sponsorship": false,
+  "posted": "2026-11-02",
+  "board": "greenhouse:clarityinnovates",
+  "first_seen": "2026-12-29T17:43-08:00"
+ },
+ {
+  "key": "gh:5290880008",
+  "company": "Obsidian Security US",
+  "title": "Software Engineer - AI Security Product",
+  "location": "Palo Alto, California, USA",
+  "url": "https://job-boards.greenhouse.io/obsidiansecurity/jobs/5290880008",
+  "level": "early",
+  "category": "AI Security",
+  "stars": 3,
+  "clearance": false,
+  "no_sponsorship": false,
+  "posted": "2026-07-03",
+  "board": "greenhouse:obsidiansecurity",
+  "first_seen": "2026-12-29T17:43-08:00"
+ },
+ {
   "key": "gh:5327751007",
   "company": "HiddenLayer",
   "title": "AI Red Teamer",
@@ -360,6 +465,51 @@
   "first_seen": "2026-12-29T16:25-08:00"
  },
  {
+  "key": "gh:6241656004",
+  "company": "Alpaca",
+  "title": "AI Security Engineer",
+  "location": "Remote -  Americas ",
+  "url": "https://job-boards.greenhouse.io/alpaca/jobs/6241656004",
+  "level": "early",
+  "category": "AI Security",
+  "stars": 3,
+  "clearance": false,
+  "no_sponsorship": false,
+  "posted": "2026-11-02",
+  "board": "greenhouse:alpaca",
+  "first_seen": "2026-12-29T17:43-08:00"
+ },
+ {
+  "key": "gh:6241868004",
+  "company": "CloudSEK",
+  "title": "Cybersecurity Consultant - USA (Remote)",
+  "location": "New Jersey",
+  "url": "https://job-boards.greenhouse.io/cloudsek/jobs/6241868004",
+  "level": "early",
+  "category": "Security Engineering",
+  "stars": 1,
+  "clearance": false,
+  "no_sponsorship": false,
+  "posted": "2026-11-03",
+  "board": "greenhouse:cloudsek",
+  "first_seen": "2026-12-29T17:43-08:00"
+ },
+ {
+  "key": "gh:6267351004",
+  "company": "Alpaca",
+  "title": "Digital Assets Security Engineer",
+  "location": "Remote - Americas",
+  "url": "https://job-boards.greenhouse.io/alpaca/jobs/6267351004",
+  "level": "early",
+  "category": "Security Engineering",
+  "stars": 3,
+  "clearance": false,
+  "no_sponsorship": false,
+  "posted": "2026-11-23",
+  "board": "greenhouse:alpaca",
+  "first_seen": "2026-12-29T17:43-08:00"
+ },
+ {
   "key": "gh:6303357004",
   "company": "Two Six Technologies",
   "title": "Vulnerability Researcher",
@@ -418,6 +568,21 @@
   "posted": "2026-09-16",
   "board": "greenhouse:charlesriverassociates",
   "first_seen": "2026-12-29T16:25-08:00"
+ },
+ {
+  "key": "gh:8199598003",
+  "company": "OpenZeppelin",
+  "title": "IT & Security Support Analyst",
+  "location": "Remote",
+  "url": "https://job-boards.greenhouse.io/openzeppelin/jobs/8199598003",
+  "level": "early",
+  "category": "Security Engineering",
+  "stars": 1,
+  "clearance": false,
+  "no_sponsorship": false,
+  "posted": "2026-11-09",
+  "board": "greenhouse:openzeppelin",
+  "first_seen": "2026-12-29T17:43-08:00"
  },
  {
   "key": "gh:8201099",
@@ -867,8 +1032,7 @@
   "no_sponsorship": false,
   "posted": "2026-09-11",
   "board": "greenhouse:spacex",
-  "first_seen": "2026-12-29T12:55-08:00",
-  "misses": 1
+  "first_seen": "2026-12-29T12:55-08:00"
  },
  {
   "key": "gh:8843974002",
@@ -899,6 +1063,21 @@
   "posted": "2026-10-08",
   "board": "greenhouse:aegworldwide",
   "first_seen": "2026-12-29T16:25-08:00"
+ },
+ {
+  "key": "gh:8853314002",
+  "company": "Core One",
+  "title": "Special Security Support Technician: Information Security",
+  "location": "Quantico, VA",
+  "url": "https://job-boards.greenhouse.io/coreone/jobs/8853314002",
+  "level": "early",
+  "category": "Security Engineering",
+  "stars": 1,
+  "clearance": true,
+  "no_sponsorship": false,
+  "posted": "2026-09-28",
+  "board": "greenhouse:coreone",
+  "first_seen": "2026-12-29T17:43-08:00"
  },
  {
   "key": "gh:8854691002",
@@ -1064,6 +1243,21 @@
   "posted": "2026-11-04",
   "board": "greenhouse:twitch",
   "first_seen": "2026-12-29T12:55-08:00"
+ },
+ {
+  "key": "gh:8940085002",
+  "company": "Pendo",
+  "title": "Associate Security Engineer",
+  "location": "Raleigh, NC",
+  "url": "https://job-boards.greenhouse.io/pendo/jobs/8940085002",
+  "level": "early",
+  "category": "Security Engineering",
+  "stars": 2,
+  "clearance": false,
+  "no_sponsorship": false,
+  "posted": "2026-11-23",
+  "board": "greenhouse:pendo",
+  "first_seen": "2026-12-29T17:43-08:00"
  },
  {
   "key": "gh:8959550002",

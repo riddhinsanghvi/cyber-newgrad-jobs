@@ -8,7 +8,7 @@ US cybersecurity jobs for new graduates and people with 0 to 2 years of experien
 
 <!-- JOBS_START -->
 
-**3** new grad · **70** early career · **2** new since yesterday · **1,002** company job boards read · last checked Dec 29, 2026 at 16:25 PST
+**4** new grad · **82** early career · **2** new since yesterday · **2,033** company job boards read · last checked Dec 29, 2026 at 17:43 PST
 
 ## New since yesterday (2)
 
@@ -17,15 +17,16 @@ US cybersecurity jobs for new graduates and people with 0 to 2 years of experien
 | ★★★ | Two Six Technologies | Vulnerability Researcher 🇺🇸<br><sub>Offensive Security</sub> | Arlington, Virginia | Dec 28 | <a href="https://job-boards.greenhouse.io/twosixtechnologies/jobs/6303357004">Apply</a> |
 | ★★ | SpaceX | Security Engineer (Blue Team) 🇺🇸<br><sub>Security Engineering</sub> | Redmond, WA | Dec 28 | <a href="https://job-boards.greenhouse.io/spacex/jobs/9000399002">Apply</a> |
 
-## New grad (3)
+## New grad (4)
 
 | Fit | Company | Role | Location | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
 | ★★★ | SpaceX | New Graduate Engineer, Software Security - '26/'27 (Starlink) 🇺🇸<br><sub>AppSec and Product Security</sub> | Hawthorne, CA; Redmond, WA; Bastrop, TX; Palo Alto, CA | Aug 19 | <a href="https://job-boards.greenhouse.io/spacex/jobs/8724316002">Apply</a> <a href="https://job-boards.greenhouse.io/spacex/jobs/8696143002">2</a> <a href="https://job-boards.greenhouse.io/spacex/jobs/8696156002">3</a> <a href="https://job-boards.greenhouse.io/spacex/jobs/8696158002">4</a> |
 | ★★ | SpaceX | New Graduate Engineer, Security Software (Starshield) 🇺🇸<br><sub>Security Engineering</sub> | Hawthorne, CA; Washington, DC | Sep 11 | <a href="https://job-boards.greenhouse.io/spacex/jobs/8802882002">Apply</a> <a href="https://job-boards.greenhouse.io/spacex/jobs/8802897002">2</a> |
+| ★★ | Applied | Cybersecurity Software Engineer - New Grad (2027)<br><sub>Security Engineering</sub> | Sunnyvale, United States | Sep 2 | <a href="https://jobs.ashbyhq.com/applied/a561fff8-aa38-4a5d-8b29-66c191f7328e">Apply</a> |
 | ★ | Charles River Associates | (2027 Bachelor's/Master's graduates) Cyber &amp; Forensic Technology Consulting Analyst/Associate<br><sub>Forensics</sub> | Boston, MA, United States; Chicago, IL, United States; Dallas, Texas, United States; Ne... | Jul 14 | <a href="https://job-boards.greenhouse.io/charlesriverassociates/jobs/8053945">Apply</a> |
 
-## Early career (70)
+## Early career (82)
 
 | Fit | Company | Role | Location | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
@@ -40,7 +41,10 @@ US cybersecurity jobs for new graduates and people with 0 to 2 years of experien
 | ★★★ | SpaceX | Security Engineer (Application Security) 🇺🇸<br><sub>AppSec and Product Security</sub> | Palo Alto, CA | Dec 8 | <a href="https://job-boards.greenhouse.io/spacex/jobs/8972637002">Apply</a> |
 | ★★★ | SpaceX | Software Security Engineer, Identity and Access (Starlink) 🇺🇸<br><sub>AppSec and Product Security</sub> | Hawthorne, CA; Redmond, WA | Dec 2 | <a href="https://job-boards.greenhouse.io/spacex/jobs/8969418002">Apply</a> <a href="https://job-boards.greenhouse.io/spacex/jobs/8969430002">2</a> |
 | ★★★ | SpaceX | Software Security Engineer, Infrastructure (Starlink) 🇺🇸<br><sub>AppSec and Product Security</sub> | Hawthorne, CA; Redmond, WA | Dec 2 | <a href="https://job-boards.greenhouse.io/spacex/jobs/8969453002">Apply</a> <a href="https://job-boards.greenhouse.io/spacex/jobs/8969471002">2</a> |
+| ★★★ | Alpaca | Digital Assets Security Engineer<br><sub>Security Engineering</sub> | Remote - Americas | Nov 23 | <a href="https://job-boards.greenhouse.io/alpaca/jobs/6267351004">Apply</a> |
 | ★★★ | Accenture Federal Services | DevSecOps Analyst 🇺🇸 🚫<br><sub>AppSec and Product Security</sub> | Herndon, VA | Nov 20 | <a href="https://job-boards.greenhouse.io/accenturefederalservices/jobs/4706989006">Apply</a> |
+| ★★★ | Clarity Innovations | Junior Reverse Engineering/Vulnerability Research Engineer<br><sub>Offensive Security</sub> | Columbus, OH | Nov 2 | <a href="https://job-boards.greenhouse.io/clarityinnovates/jobs/5280086007">Apply</a> |
+| ★★★ | Alpaca | AI Security Engineer<br><sub>AI Security</sub> | Remote - Americas | Nov 2 | <a href="https://job-boards.greenhouse.io/alpaca/jobs/6241656004">Apply</a> |
 | ★★★ | CHAOS Industries | Product Security Engineer 🇺🇸<br><sub>AppSec and Product Security</sub> | El Segundo, California, United States | Oct 24 | <a href="https://job-boards.greenhouse.io/chaosindustries/jobs/5270684007">Apply</a> |
 | ★★★ | GuidePoint Security | Application Security Engineer - North Central region 🚫<br><sub>AppSec and Product Security</sub> | Remote; North Central | Oct 8 | <a href="https://job-boards.greenhouse.io/guidepointsecurity/jobs/6220720004">Apply</a> |
 | ★★★ | AEG Worldwide | Development Security Operations (DevSecOps) Engineer 🚫<br><sub>AppSec and Product Security</sub> | Los Angeles, CA | Oct 8 | <a href="https://job-boards.greenhouse.io/aegworldwide/jobs/8845995002">Apply</a> |
@@ -52,19 +56,24 @@ US cybersecurity jobs for new graduates and people with 0 to 2 years of experien
 | ★★★ | SpaceX | Product Security Engineer (Starshield) 🇺🇸<br><sub>AppSec and Product Security</sub> | Hawthorne, CA; Washington, DC | Aug 21 | <a href="https://job-boards.greenhouse.io/spacex/jobs/8738670002">Apply</a> <a href="https://job-boards.greenhouse.io/spacex/jobs/8738708002">2</a> |
 | ★★★ | SpaceX | Product Security Engineer (Starlink) 🇺🇸<br><sub>AppSec and Product Security</sub> | Redmond, WA; Hawthorne, CA; Bastrop, TX | Aug 17 | <a href="https://job-boards.greenhouse.io/spacex/jobs/8719856002">Apply</a> <a href="https://job-boards.greenhouse.io/spacex/jobs/8719859002">2</a> <a href="https://job-boards.greenhouse.io/spacex/jobs/8719864002">3</a> |
 | ★★★ | Accenture Federal Services | Vulnerability Assessment Analyst 🇺🇸 🚫<br><sub>Offensive Security</sub> | Columbia, MD | Jul 8 | <a href="https://job-boards.greenhouse.io/accenturefederalservices/jobs/4695617006">Apply</a> |
+| ★★★ | Obsidian Security US | Software Engineer - AI Security Product<br><sub>AI Security</sub> | Palo Alto, California, USA | Jul 3 | <a href="https://job-boards.greenhouse.io/obsidiansecurity/jobs/5290880008">Apply</a> |
 | ★★ | SpaceX | Security Engineer (Blue Team) 🇺🇸<br><sub>Security Engineering</sub> | Redmond, WA | Dec 28 | <a href="https://job-boards.greenhouse.io/spacex/jobs/9000399002">Apply</a> |
 | ★★ | SpaceX | Security Engineer (Identity and Access Management) 🇺🇸<br><sub>Identity</sub> | Redmond, WA | Dec 21 | <a href="https://job-boards.greenhouse.io/spacex/jobs/8994281002">Apply</a> |
 | ★★ | Bertram Capital Management | Cybersecurity Analyst<br><sub>Security Engineering</sub> | Broomfield, CO or Foster City, CA | Dec 18 | <a href="https://job-boards.greenhouse.io/bertramcapitalmanagement/jobs/8993248002">Apply</a> |
 | ★★ | Anduril | Associate Systems Security Engineer, Program Protection 🇺🇸<br><sub>Security Engineering</sub> | Costa Mesa, California, United States | Dec 17 | <a href="https://job-boards.greenhouse.io/andurilindustries/jobs/5330155007">Apply</a> |
 | ★★ | Flexport | Security Engineer, Corporate Security<br><sub>Security Engineering</sub> | Bellevue, Washington, United States | Dec 16 | <a href="https://job-boards.greenhouse.io/flexport/jobs/8489274">Apply</a> |
 | ★★ | Roblox | &#91;2027&#93; Security Software Engineer, Early Career<br><sub>Security Engineering</sub> | San Mateo, CA, United States | Dec 15 | <a href="https://job-boards.greenhouse.io/roblox/jobs/8431693">Apply</a> |
+| ★★ | Amplitude | Security Engineer II<br><sub>Security Engineering</sub> | San Francisco , United States | Dec 14 | <a href="https://jobs.ashbyhq.com/amplitude/42f140f6-8eab-49f4-bdb1-5091c1d6f4e2">Apply</a> |
 | ★★ | Coinbase | Security Engineer, Infrastructure<br><sub>Cloud and Infrastructure Security</sub> | Remote - USA | Dec 11 | <a href="https://job-boards.greenhouse.io/coinbase/jobs/8464961">Apply</a> |
 | ★★ | Illumio | Member of Technical Staff II, Cloud Security<br><sub>Cloud and Infrastructure Security</sub> | Sunnyvale, California - HQ, United States | Dec 10 | <a href="https://jobs.ashbyhq.com/illumio/2b0dc00c-aded-4a7c-a32c-b66b75c6cf6c">Apply</a> |
 | ★★ | Agilysys | Cyber Security Analyst 🚫<br><sub>Security Engineering</sub> | Alpharetta, GA | Dec 10 | <a href="https://job-boards.greenhouse.io/agilysys/jobs/4546977009">Apply</a> |
 | ★★ | SpaceX | Security Engineer (Platform Security) 🇺🇸<br><sub>Cloud and Infrastructure Security</sub> | Palo Alto, CA | Dec 8 | <a href="https://job-boards.greenhouse.io/spacex/jobs/8972642002">Apply</a> |
 | ★★ | HealthVerity | Security Analyst<br><sub>Security Engineering</sub> | Philadelphia, PA | Dec 6 | <a href="https://job-boards.greenhouse.io/healthverity/jobs/5503474008">Apply</a> |
+| ★★ | Tenex | Cybersecurity Analyst<br><sub>Security Engineering</sub> | Kansas City, MO SOC, United States | Nov 27 | <a href="https://jobs.ashbyhq.com/tenex/fe1d3543-ed81-4d64-bf14-e5bbadf5cb00">Apply</a> |
 | ★★ | SpaceX | Security Analyst (Threat Detection) 🇺🇸<br><sub>SOC and Detection</sub> | Palo Alto, CA | Nov 24 | <a href="https://job-boards.greenhouse.io/spacex/jobs/8959550002">Apply</a> |
 | ★★ | SpaceX | Security Engineer (Detection Engineering) 🇺🇸<br><sub>SOC and Detection</sub> | Palo Alto, CA | Nov 24 | <a href="https://job-boards.greenhouse.io/spacex/jobs/8959556002">Apply</a> |
+| ★★ | Pendo | Associate Security Engineer<br><sub>Security Engineering</sub> | Raleigh, NC | Nov 23 | <a href="https://job-boards.greenhouse.io/pendo/jobs/8940085002">Apply</a> |
+| ★★ | Mach Industries | Security Engineer 🇺🇸 🚫<br><sub>Security Engineering</sub> | Huntington Beach, California, United States | Nov 15 | <a href="https://job-boards.greenhouse.io/machindustries/jobs/4507989009">Apply</a> |
 | ★★ | Tanium | Software Engineer II, AI Security<br><sub>AI Security</sub> | Durham, NC (Hybrid) | Nov 6 | <a href="https://job-boards.greenhouse.io/tanium/jobs/8359784">Apply</a> |
 | ★★ | Snowflake | Software Engineer - Trust &amp; Platform Security<br><sub>Cloud and Infrastructure Security</sub> | US-WA-Bellevue, United States | Oct 30 | <a href="https://jobs.ashbyhq.com/snowflake/2887def2-f6d8-44fb-b6c4-976329de7d5f">Apply</a> |
 | ★★ | Coinbase | Security Engineer, Corporate Security<br><sub>Security Engineering</sub> | Remote - USA | Oct 26 | <a href="https://job-boards.greenhouse.io/coinbase/jobs/8319444">Apply</a> |
@@ -75,6 +84,7 @@ US cybersecurity jobs for new graduates and people with 0 to 2 years of experien
 | ★★ | Accenture Federal Services | Information System Security Engineer (ISSE) 🚫<br><sub>Security Engineering</sub> | Huntsville, AL | Sep 25 | <a href="https://job-boards.greenhouse.io/accenturefederalservices/jobs/4716108006">Apply</a> |
 | ★★ | Appian Corporation | AI Security Engineer<br><sub>AI Security</sub> | McLean, Virginia | Sep 14 | <a href="https://job-boards.greenhouse.io/appian/jobs/8201099">Apply</a> |
 | ★★ | SpaceX | Security Software Engineer (Starshield) 🇺🇸<br><sub>Security Engineering</sub> | Hawthorne, CA; Washington, DC | Sep 10 | <a href="https://job-boards.greenhouse.io/spacex/jobs/8795658002">Apply</a> <a href="https://job-boards.greenhouse.io/spacex/jobs/8795665002">2</a> |
+| ★★ | Sevenai | Security Analyst - Tier 2<br><sub>Security Engineering</sub> | Boston, MA, United States | Aug 26 | <a href="https://jobs.ashbyhq.com/sevenai/2cd92fa3-40fb-4ae8-8979-e62306ae7d40">Apply</a> |
 | ★★ | SpaceX | Security Software Engineer (Starlink) 🇺🇸<br><sub>Security Engineering</sub> | Redmond, WA; Hawthorne, CA; Bastrop, TX | Aug 17 | <a href="https://job-boards.greenhouse.io/spacex/jobs/8719854002">Apply</a> <a href="https://job-boards.greenhouse.io/spacex/jobs/8719860002">2</a> <a href="https://job-boards.greenhouse.io/spacex/jobs/8719865002">3</a> |
 | ★★ | SpaceX | Embedded Security Engineer (Starlink) 🇺🇸<br><sub>Security Engineering</sub> | Redmond, WA; Hawthorne, CA; Bastrop, TX | Aug 17 | <a href="https://job-boards.greenhouse.io/spacex/jobs/8719857002">Apply</a> <a href="https://job-boards.greenhouse.io/spacex/jobs/8719858002">2</a> <a href="https://job-boards.greenhouse.io/spacex/jobs/8719863002">3</a> |
 | ★★ | Illumio | Member of Technical Staff II - Cloud Security<br><sub>Cloud and Infrastructure Security</sub> | HQ - Sunnyvale (Office), United States | Jul 13 | <a href="https://jobs.ashbyhq.com/illumio/6c85c68b-214e-406e-9b08-663b4c1d493a">Apply</a> |
@@ -90,12 +100,15 @@ US cybersecurity jobs for new graduates and people with 0 to 2 years of experien
 | ★ | Coinbase | Cyber Defense &amp; Response Engineer<br><sub>Security Engineering</sub> | Remote - USA | Dec 3 | <a href="https://job-boards.greenhouse.io/coinbase/jobs/8439388">Apply</a> |
 | ★ | SpaceX | Network Security Administrator 🇺🇸<br><sub>Cloud and Infrastructure Security</sub> | Starbase, TX; Bastrop, TX | Nov 24 | <a href="https://job-boards.greenhouse.io/spacex/jobs/8959579002">Apply</a> <a href="https://job-boards.greenhouse.io/spacex/jobs/8959583002">2</a> |
 | ★ | AGE Solutions | Security Control Assessor, Jr 🇺🇸<br><sub>GRC and Risk</sub> | Alexandria, Virginia, United States, Chambersburg, Pennsylvania, United States, Fort Me... | Nov 9 | <a href="https://job-boards.greenhouse.io/agecareers/jobs/5477091008">Apply</a> |
+| ★ | OpenZeppelin | IT &amp; Security Support Analyst<br><sub>Security Engineering</sub> | Remote | Nov 9 | <a href="https://job-boards.greenhouse.io/openzeppelin/jobs/8199598003">Apply</a> |
 | ★ | Tanium | Applied AI Engineer II<br><sub>Engineering at a security company</sub> | Addison, TX (Hybrid); Durham, NC (Hybrid) | Nov 6 | <a href="https://job-boards.greenhouse.io/tanium/jobs/8335147">Apply</a> |
 | ★ | Twitch | Software Dev Engineer I - Security Platform<br><sub>Cloud and Infrastructure Security</sub> | San Francisco, CA; Seattle, WA; Irvine, CA | Nov 4 | <a href="https://job-boards.greenhouse.io/twitch/jobs/8929545002">Apply</a> <a href="https://job-boards.greenhouse.io/twitch/jobs/8931343002">2</a> <a href="https://job-boards.greenhouse.io/twitch/jobs/8931345002">3</a> |
+| ★ | CloudSEK | Cybersecurity Consultant - USA (Remote)<br><sub>Security Engineering</sub> | New Jersey | Nov 3 | <a href="https://job-boards.greenhouse.io/cloudsek/jobs/6241868004">Apply</a> |
 | ★ | Capital Technology Group | CyberArk SME / DevOps Engineer 🇺🇸<br><sub>Security Engineering</sub> | Remote (US) | Oct 19 | <a href="https://job-boards.greenhouse.io/capitaltg/jobs/5268774007">Apply</a> |
 | ★ | SpaceX | Insider Threat Program Analyst 🇺🇸<br><sub>Threat Intelligence</sub> | Hawthorne, CA | Oct 13 | <a href="https://job-boards.greenhouse.io/spacex/jobs/8886722002">Apply</a> |
 | ★ | SpaceX | Insider Threat Analyst 🇺🇸<br><sub>Threat Intelligence</sub> | Hawthorne, CA | Oct 13 | <a href="https://job-boards.greenhouse.io/spacex/jobs/8886723002">Apply</a> |
 | ★ | Anduril | Mission Software Engineer, Mission Systems, Cyber Security 🇺🇸<br><sub>Security Engineering</sub> | Costa Mesa, California, United States | Oct 7 | <a href="https://job-boards.greenhouse.io/andurilindustries/jobs/5260387007">Apply</a> |
+| ★ | Core One | Special Security Support Technician: Information Security 🇺🇸<br><sub>Security Engineering</sub> | Quantico, VA | Sep 28 | <a href="https://job-boards.greenhouse.io/coreone/jobs/8853314002">Apply</a> |
 | ★ | Charles River Associates | Associate/Cyber Incident Response eDiscovery (Forensic Services practice)<br><sub>SOC and Detection</sub> | Boston, MA, United States; Chicago, IL, United States; Dallas, Texas, United States; Ne... | Sep 16 | <a href="https://job-boards.greenhouse.io/charlesriverassociates/jobs/8189911">Apply</a> |
 | ★ | Charles River Associates | Consulting Associate/Cyber Incident Response eDiscovery (Forensic Services practice)<br><sub>SOC and Detection</sub> | Boston, MA, United States; Chicago, IL, United States; Dallas, Texas, United States; Ne... | Sep 16 | <a href="https://job-boards.greenhouse.io/charlesriverassociates/jobs/8189933">Apply</a> |
 | ★ | Accenture Federal Services | Cybersecurity Incident Response Triage Analyst 🇺🇸 🚫<br><sub>SOC and Detection</sub> | Arlington, VA | Aug 11 | <a href="https://job-boards.greenhouse.io/accenturefederalservices/jobs/4704329006">Apply</a> |
