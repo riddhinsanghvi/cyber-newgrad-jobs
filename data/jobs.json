@@ -315,21 +315,6 @@
   "first_seen": "2026-12-29T12:55-08:00"
  },
  {
-  "key": "gh:5268774007",
-  "company": "Capital Technology Group",
-  "title": "CyberArk SME / DevOps Engineer",
-  "location": "Remote (US)",
-  "url": "https://job-boards.greenhouse.io/capitaltg/jobs/5268774007",
-  "level": "early",
-  "category": "Security Engineering",
-  "stars": 1,
-  "clearance": true,
-  "no_sponsorship": false,
-  "posted": "2026-10-19",
-  "board": "greenhouse:capitaltg",
-  "first_seen": "2026-12-29T16:25-08:00"
- },
- {
   "key": "gh:5270684007",
   "company": "CHAOS Industries",
   "title": "Product Security Engineer",
@@ -613,21 +598,6 @@
   "posted": "2026-12-28",
   "board": "greenhouse:twosixtechnologies",
   "first_seen": "2026-12-29T12:55-08:00"
- },
- {
-  "key": "gh:7793294003",
-  "company": "NetSage",
-  "title": "Vulnerability Researcher-Junior",
-  "location": "Annapolis Junction, Maryland, United States",
-  "url": "https://job-boards.greenhouse.io/netsage/jobs/7793294003",
-  "level": "early",
-  "category": "Offensive Security",
-  "stars": 3,
-  "clearance": true,
-  "no_sponsorship": false,
-  "posted": "2026-07-02",
-  "board": "greenhouse:netsage",
-  "first_seen": "2026-12-29T18:08-08:00"
  },
  {
   "key": "gh:8053945",
