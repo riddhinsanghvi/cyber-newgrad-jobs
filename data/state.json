@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-29T17:43:51-08:00",
+ "last_run": "2026-12-29T18:08:39-08:00",
  "failed_boards": [
   "workday:adobe/external_experienced",
   "workday:allstate/allstate_careers",
@@ -20,6 +20,7 @@
   "workday:disney/disneycareer",
   "workday:ebay/apply",
   "workday:ffive/f5jobs",
+  "workday:fmr/FidelityCareers",
   "workday:gdit/External_Career_Site",
   "workday:ghr/Lateral-US",
   "workday:globalhr/REC_RTX_Ext_Gateway",
@@ -51,6 +52,6 @@
   "workday:zoom/Zoom"
  ],
  "readings": {},
- "last_full": "2026-12-29T17:43:51-08:00",
- "companies": 2033
+ "last_full": "2026-12-29T18:08:39-08:00",
+ "companies": 2599
 }

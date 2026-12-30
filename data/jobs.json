@@ -195,6 +195,21 @@
   "first_seen": "2026-12-29T16:25-08:00"
  },
  {
+  "key": "gh:4700706006",
+  "company": "Echodyne Corp",
+  "title": "Security Engineer II",
+  "location": "Kirkland, WA",
+  "url": "https://job-boards.greenhouse.io/echodynecorp/jobs/4700706006",
+  "level": "early",
+  "category": "Security Engineering",
+  "stars": 2,
+  "clearance": false,
+  "no_sponsorship": false,
+  "posted": "2026-09-01",
+  "board": "greenhouse:echodynecorp",
+  "first_seen": "2026-12-29T18:08-08:00"
+ },
+ {
   "key": "gh:4704329006",
   "company": "Accenture Federal Services",
   "title": "Cybersecurity Incident Response Triage Analyst",
@@ -360,6 +375,36 @@
   "first_seen": "2026-12-29T17:43-08:00"
  },
  {
+  "key": "gh:5298122007",
+  "company": "The Trade Desk",
+  "title": "Cybersecurity Software Engineer II",
+  "location": "Bellevue; Boston; New York; Ventura",
+  "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5298122007",
+  "level": "early",
+  "category": "Security Engineering",
+  "stars": 3,
+  "clearance": false,
+  "no_sponsorship": false,
+  "posted": "2026-11-20",
+  "board": "greenhouse:thetradedesk",
+  "first_seen": "2026-12-29T18:08-08:00"
+ },
+ {
+  "key": "gh:5308837007",
+  "company": "MSG Entertainment Holdings, LLC",
+  "title": "Information Security - Summer 2027 Student Associate",
+  "location": "New York City, NY",
+  "url": "https://job-boards.greenhouse.io/msgentertainmentholdingsllc/jobs/5308837007",
+  "level": "early",
+  "category": "Security Engineering",
+  "stars": 1,
+  "clearance": false,
+  "no_sponsorship": false,
+  "posted": "2026-12-01",
+  "board": "greenhouse:msgentertainmentholdingsllc",
+  "first_seen": "2026-12-29T18:08-08:00"
+ },
+ {
   "key": "gh:5327751007",
   "company": "HiddenLayer",
   "title": "AI Red Teamer",
@@ -418,6 +463,51 @@
   "posted": "2026-11-09",
   "board": "greenhouse:agecareers",
   "first_seen": "2026-12-29T16:25-08:00"
+ },
+ {
+  "key": "gh:5493128008",
+  "company": "Lumos",
+  "title": "IT Security Analyst",
+  "location": "United States of America (USA), Remote",
+  "url": "https://job-boards.greenhouse.io/lumosfiber/jobs/5493128008",
+  "level": "early",
+  "category": "Security Engineering",
+  "stars": 3,
+  "clearance": false,
+  "no_sponsorship": false,
+  "posted": "2026-11-23",
+  "board": "greenhouse:lumosfiber",
+  "first_seen": "2026-12-29T18:08-08:00"
+ },
+ {
+  "key": "gh:5497688008",
+  "company": "Northmarq",
+  "title": "Security Support Specialist II",
+  "location": "Minneapolis, Minnesota, United States",
+  "url": "https://job-boards.greenhouse.io/northmarq/jobs/5497688008",
+  "level": "early",
+  "category": "Security Engineering",
+  "stars": 1,
+  "clearance": false,
+  "no_sponsorship": true,
+  "posted": "2026-12-01",
+  "board": "greenhouse:northmarq",
+  "first_seen": "2026-12-29T18:08-08:00"
+ },
+ {
+  "key": "gh:5498769008",
+  "company": "MEMX",
+  "title": "Information Security Engineer",
+  "location": "United States",
+  "url": "https://job-boards.greenhouse.io/memx/jobs/5498769008",
+  "level": "early",
+  "category": "Security Engineering",
+  "stars": 2,
+  "clearance": false,
+  "no_sponsorship": false,
+  "posted": "2026-12-02",
+  "board": "greenhouse:memx",
+  "first_seen": "2026-12-29T18:08-08:00"
  },
  {
   "key": "gh:5503474008",
@@ -523,6 +613,21 @@
   "posted": "2026-12-28",
   "board": "greenhouse:twosixtechnologies",
   "first_seen": "2026-12-29T12:55-08:00"
+ },
+ {
+  "key": "gh:7793294003",
+  "company": "NetSage",
+  "title": "Vulnerability Researcher-Junior",
+  "location": "Annapolis Junction, Maryland, United States",
+  "url": "https://job-boards.greenhouse.io/netsage/jobs/7793294003",
+  "level": "early",
+  "category": "Offensive Security",
+  "stars": 3,
+  "clearance": true,
+  "no_sponsorship": false,
+  "posted": "2026-07-02",
+  "board": "greenhouse:netsage",
+  "first_seen": "2026-12-29T18:08-08:00"
  },
  {
   "key": "gh:8053945",
@@ -1423,6 +1528,21 @@
   "posted": "2026-12-09",
   "board": "greenhouse:spacex",
   "first_seen": "2026-12-29T12:55-08:00"
+ },
+ {
+  "key": "gh:8978188002",
+  "company": "DISCO",
+  "title": "IT Security Analyst- US",
+  "location": "Austin, TX",
+  "url": "https://job-boards.greenhouse.io/disco/jobs/8978188002",
+  "level": "early",
+  "category": "Security Engineering",
+  "stars": 2,
+  "clearance": false,
+  "no_sponsorship": true,
+  "posted": "2026-12-09",
+  "board": "greenhouse:disco",
+  "first_seen": "2026-12-29T18:08-08:00"
  },
  {
   "key": "gh:8978901002",
