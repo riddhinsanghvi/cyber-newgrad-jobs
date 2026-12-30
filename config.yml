@@ -1,7 +1,10 @@
-# When to run, in local time. The workflow wakes every 30 minutes and does the
-# full search once per slot, because GitHub often starts scheduled jobs late.
+# When to run, in local time. The workflow wakes every 30 minutes and runs each
+# slot once, because GitHub often starts scheduled jobs late.
 timezone: America/Los_Angeles
+# Full search: every known company.
 slots: ["07:00", "18:00"]
+# Quick search: only companies that recently had a security job, plus Amazon.
+quick_slots: ["09:00", "11:00", "13:00", "15:00", "17:00", "20:00", "22:00"]
 
 # Jobs asking for more than this many years are dropped.
 max_years: 2

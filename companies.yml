@@ -1,4 +1,5 @@
-# Job boards the agent reads. To add a company, open its careers page, see which
+# Hand-picked companies. The agent also discovers thousands more by itself
+# (see agent/discover.py), so add one here only if it is missing. To add a company, open its careers page, see which
 # system the job links use, and put its name and slug under that heading.
 greenhouse:
 - name: Affirm
@@ -593,3 +594,6 @@ smartrecruiters:
 amazon:
 - name: Amazon
   slug: security
+muse:
+- name: ""
+  slug: entry-level

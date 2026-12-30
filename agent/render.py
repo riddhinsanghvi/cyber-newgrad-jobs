@@ -49,7 +49,7 @@ def table(jobs):
     return "\n".join(lines) + "\n"
 
 
-def build(jobs, when, today):
+def build(jobs, when, today, companies=0):
     live = [j for j in jobs if not j.get("closed_on")]
     new = [j for j in live if is_new(j, today)]
     grad = [j for j in live if j["level"] == "newgrad"]
@@ -57,7 +57,7 @@ def build(jobs, when, today):
     interns = [j for j in live if j["level"] == "intern"]
     closed = sorted((j for j in jobs if j.get("closed_on")), key=lambda j: j["closed_on"], reverse=True)
     n = lambda rows: len(grouped(rows))
-    out = [f"**{n(grad)}** new grad · **{n(early)}** early career · **{n(new)}** new since yesterday · last checked {when}\n",
+    out = [f"**{n(grad)}** new grad · **{n(early)}** early career · **{n(new)}** new since yesterday · **{companies:,}** company job boards read · last checked {when}\n",
            f"## New since yesterday ({n(new)})\n", table(new),
            f"## New grad ({n(grad)})\n", table(grad), f"## Early career ({n(early)})\n", table(early)]
     if interns:
@@ -70,8 +70,8 @@ def build(jobs, when, today):
     return "\n".join(out)
 
 
-def write(path, jobs, when, today):
+def write(path, jobs, when, today, companies=0):
     text = path.read_text()
     head, rest = text.split(START, 1)
     tail = rest.split(END, 1)[1]
-    path.write_text(f"{head}{START}\n\n{build(jobs, when, today)}\n{END}{tail}")
+    path.write_text(f"{head}{START}\n\n{build(jobs, when, today, companies)}\n{END}{tail}")

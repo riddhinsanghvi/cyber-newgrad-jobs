@@ -21,10 +21,12 @@ CYBER = re.compile(
     r"|\breverse engineer|\bexploit|\bsecurity\b|\bsoc analyst\b|\bnetwork defense|\bcryptograph", re.I)
 ENGINEERING = re.compile(r"\b(engineer|developer|researcher|technical staff|analyst)\b", re.I)
 NOT_CYBER = re.compile(
-    r"\bsecurity (?:guard|officer|screener|associate, manufacturing)|physical security|public safety|asset protection"
+    r"\bsecurity (?:guard|officer|screener|agent|attendant|ambassador|host|dispatcher|driver|installer|concierge|patrol|associate, manufacturing)"
+    r"|\b(?:armed|unarmed|patrol|alarm|locksmith|casino|hotel|airport|aviation security|school|event security|cctv|food security|border security|k-?9)\b"
+    r"|physical security|public safety|asset protection"
     r"|(?<!data )loss prevention|industrial security|personnel security|protective|violen(?:t|ce)|security representative|veterans transition|military development|authentication analyst|\bgsoc\b"
     r"|global security operations|social security|national security (?:policy|analyst)|homeland security policy"
-    r"|\b(?:sales(?! engineer)|account|marketing|recruit\w*|talent|finance|financial|accounting|payroll|legal|counsel|"
+    r"|\b(?:sales|account|marketing|recruit\w*|talent|finance|financial|accounting|payroll|legal|counsel|"
     r"attorney|paralegal|customer success|business development|designer|copywriter|underwrit\w*|claims?|facilities|"
     r"mechanical|electrical|chemical|civil|manufacturing|asic|rtl|soc design|physical design|treasury|billing|"
     r"equity research|skillbridge|returnship|military fellowship|video security)\b", re.I)
@@ -156,6 +158,26 @@ def title_ok(title, security_company=False):
     return bool(security_company and ENGINEERING.search(title) and level(title))
 
 
+def worth_reading(title, location, security_company=False):
+    """Could this posting qualify, judging by its title and place alone?"""
+    return title_ok(title, security_company) and level(title) != "intern" and is_us(location)
+
+
+CLEARLY_CYBER = re.compile(
+    r"cyber|infosec|information security|appsec|application security|product security|cloud security|network security|"
+    r"devsecops|penetration|pentest|red team|vulnerabilit|malware|siem|software|security engineer", re.I)
+CYBER_WORDS = re.compile(
+    r"cyber|vulnerabilit|\bsiem\b|firewall|encryption|infosec|information security|malware|phishing|\bnist\b|"
+    r"application security|cloud|software|source code|penetration test|\bowasp\b|endpoint|threat intel", re.I)
+
+
+def is_computer_security(title, description):
+    """A bare "Security Specialist I" may be a guard job. Its description has to talk about computers."""
+    if CLEARLY_CYBER.search(title):
+        return True
+    return len({w.lower() for w in CYBER_WORDS.findall(plain(description))}) >= 3
+
+
 def category(title):
     for name, pattern in CATEGORIES:
         if re.search(pattern, title, re.I):
@@ -173,12 +195,14 @@ def judge(job, max_years=2, include_internships=False):
         return "", "internship"
     if not is_us(job["location"]):
         return "", "location"
+    if not job.get("security_company") and not is_computer_security(title, job.get("description")):
+        return "", "not computer security"
     years = years_required(job.get("description"))
     if years is not None and years > max_years:
         return "", "years"
     if not kind:
         # "Security Engineer" with no level: only the description can prove it is junior.
-        if years is None:
+        if years is None and not job.get("entry_level"):
             return "", "level not stated"
         kind = "early"
     return kind, ""

@@ -3,7 +3,7 @@ from datetime import date, datetime
 from unittest import mock
 from zoneinfo import ZoneInfo
 
-from agent import filters, render, run, sources
+from agent import discover, filters, render, run, sources
 
 PT = ZoneInfo("America/Los_Angeles")
 
@@ -27,8 +27,13 @@ class Filters(unittest.TestCase):
                           (("Security Guard I",), "title"), (("Software Engineer, New Grad",), "title"),
                           (("Security Intern",), "internship"), (("Security Engineer",), "level not stated"),
                           (("Security Analyst I", "Toronto, Canada"), "location"),
-                          (("Security Analyst II", "Austin, TX", "Requires 5+ years of experience"), "years")]:
+                          (("Cybersecurity Analyst II", "Austin, TX", "Requires 5+ years of experience"), "years")]:
             self.assertEqual(self.verdict(*args), ("", why), args)
+
+    def test_guard_jobs_stay_out(self):
+        self.assertEqual(self.verdict("Security Specialist I", description="Walk the building and check badges")[1], "not computer security")
+        self.assertEqual(self.verdict("Security Specialist I", description="Tune the SIEM, firewall and endpoint tools")[0], "early")
+        self.assertEqual(self.verdict("Armed Security Associate")[1], "title")
 
     def test_years(self):
         y = filters.years_required
@@ -60,14 +65,22 @@ class Keys(unittest.TestCase):
 
 class Sources(unittest.TestCase):
     def test_board_shapes(self):
-        gh = {"jobs": [{"id": 5, "title": "T", "location": {"name": "Remote"}, "offices": [{"location": "Canada"}],
-                        "first_published": "2026-12-01T10:00:00-05:00", "content": "&lt;p&gt;x&lt;/p&gt;"}]}
-        with mock.patch.object(sources, "fetch", return_value=gh):
-            got = sources.greenhouse({"slug": "a"})[0]
-        self.assertEqual((got["posted"], got["location"]), ("2026-12-01", "Remote; Canada"))
+        listing = {"jobs": [{"id": 5, "title": "Security Engineer I", "location": {"name": "Remote"}, "company_name": "Acme",
+                             "first_published": "2026-12-01T10:00:00-05:00"}, {"id": 6, "title": "Chef", "location": {"name": "Austin, TX"}}]}
+        full = {"content": "&lt;p&gt;x&lt;/p&gt;", "offices": [{"location": "Canada"}]}
+        with mock.patch.object(sources, "fetch", side_effect=[listing, full]):
+            got = sources.greenhouse({"slug": "a"})
+        self.assertEqual((got[0]["posted"], got[0]["location"], len(got)), ("2026-12-01", "Remote; Canada", 2))
         with mock.patch.object(sources, "fetch", return_value=None), mock.patch.object(sources, "WORKDAY_PAUSE", 0):
             for read in sources.READERS.values():
                 self.assertIsNone(read({"slug": "a", "tenant": "a", "instance": "wd1", "board": "b"}))
+
+
+class Discover(unittest.TestCase):
+    def test_company_from_page_address(self):
+        for url, slug in (("https://jobs.lever.co/acme/123", "acme"), ("https://boards.greenhouse.io/embed/job_board?for=acme", "acme"),
+                          ("https://jobs.ashbyhq.com/robots.txt", ""), ("https://jobs.lever.co/", "")):
+            self.assertEqual(discover.slug_of(url), slug)
 
 
 class Clock(unittest.TestCase):
@@ -97,6 +110,9 @@ class Merge(unittest.TestCase):
     def test_silent_board_closes_nothing(self):
         for answer in (None, []):
             self.assertEqual(self.go([self.ROW], {"lever:a": answer}), [self.ROW])
+
+    def test_quick_search_leaves_other_companies_alone(self):
+        self.assertEqual(run.merge([self.ROW], {}, set(), {}, self.NOW, 30, {"lever:a"}), [self.ROW])
 
     def test_drops_job_that_stopped_qualifying(self):
         self.assertEqual(self.go([self.ROW], {"lever:a": [{}]}, ["k"]), [])

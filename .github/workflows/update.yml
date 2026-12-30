@@ -2,8 +2,8 @@ name: Find jobs
 
 on:
   schedule:
-    # Wakes every 30 minutes; the first step stops unless the 7 am or 6 pm
-    # Pacific slot is waiting. GitHub can start scheduled runs hours late, so
+    # Wakes every 30 minutes; the first step stops unless a slot
+    # in config.yml is waiting. GitHub can start scheduled runs hours late, so
     # one cron line per slot is not reliable.
     - cron: "11,41 * * * *"
   workflow_dispatch:
@@ -20,7 +20,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 90
     permissions:
       contents: write
     steps:
@@ -36,22 +36,22 @@ jobs:
         id: clock
         run: python -m agent.run --due
       - name: Tests
-        if: steps.clock.outputs.due == 'true' || github.event_name != 'schedule'
+        if: steps.clock.outputs.mode != 'none' || github.event_name != 'schedule'
         run: python -m unittest discover -s tests
       - name: Search
-        if: steps.clock.outputs.due == 'true' || github.event_name != 'schedule'
+        if: steps.clock.outputs.mode != 'none' || github.event_name != 'schedule'
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           PYTHONUNBUFFERED: "1"
-        run: python -m agent.run
+        run: python -m agent.run ${{ github.event_name == 'schedule' && steps.clock.outputs.mode == 'quick' && '--quick' || '' }}
       - name: Publish
-        if: steps.clock.outputs.due == 'true' || github.event_name != 'schedule'
+        if: steps.clock.outputs.mode != 'none' || github.event_name != 'schedule'
         env:
           TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md data/jobs.json data/state.json
+          git add README.md data/
           git diff --staged --quiet && exit 0
           git commit -qm "Update job list"
           auth="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)"

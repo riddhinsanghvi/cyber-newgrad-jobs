@@ -1,6 +1,6 @@
 # Cyber New Grad Jobs
 
-US cybersecurity jobs for new graduates and people with 0 to 2 years of experience. An agent reads company job boards directly every morning and evening (Pacific time) and updates this page.
+US cybersecurity jobs for new graduates and people with 0 to 2 years of experience. An agent finds companies by itself, reads all their job boards every morning and evening (Pacific time), rechecks the most likely ones through the day, and updates this page.
 
 **Fit:** ★★★ application, product and offensive security · ★★ other security engineering and analyst roles · ★ everything else that qualifies. Edit the words in [config.yml](config.yml).
 
@@ -82,8 +82,8 @@ US cybersecurity jobs for new graduates and people with 0 to 2 years of experien
 
 ## How it works
 
-1. **Wake up.** [GitHub Actions](.github/workflows/update.yml) checks every 30 minutes whether the 7 am or 6 pm search is due. GitHub can delay scheduled runs, so the search may start later than that.
-2. **Read.** [sources.py](agent/sources.py) reads the public Greenhouse, Lever, Ashby, Workday, SmartRecruiters and Amazon job boards in [companies.yml](companies.yml).
+1. **Discover.** Once a week, [discover.py](agent/discover.py) looks in [Common Crawl](https://commoncrawl.org), a free public index of the web, for every company with a Greenhouse, Lever or Ashby job page. No one has to list them.
+2. **Read.** [sources.py](agent/sources.py) reads those boards, plus Amazon, The Muse, and the Workday and SmartRecruiters sites in [companies.yml](companies.yml). Full search at 7 am and 6 pm. Quick search about every two hours, covering companies that recently had a security job. GitHub can start scheduled runs late.
 3. **Judge.** [filters.py](agent/filters.py) keeps US cybersecurity jobs that are not senior and ask for 2 years or less. A plain title like "Security Engineer" gets in only if its description says 2 years or less.
 4. **Second opinion (optional).** With an `ANTHROPIC_API_KEY` repo secret, Claude reads each new posting and can reject it ([reader.py](agent/reader.py)).
 5. **Publish.** New jobs are added. A job missing from its board twice in a row moves to Closed. If a site does not answer, its jobs stay.

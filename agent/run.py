@@ -1,11 +1,13 @@
 """The agent: check the clock, read every board, judge, compare with last time, publish.
 
-    python -m agent.run --due    say whether a morning or evening slot is waiting
-    python -m agent.run          do a full search now
+    python -m agent.run --due      say which search is waiting: full, quick or none
+    python -m agent.run            full search: every known company
+    python -m agent.run --quick    only companies that had a security job in the last full search
 """
 import json
 import os
 import random
+import re
 import sys
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta
@@ -14,10 +16,10 @@ from zoneinfo import ZoneInfo
 
 import yaml
 
-from . import filters, reader, render, sources
+from . import discover, filters, reader, render, sources
 
 ROOT = Path(__file__).resolve().parent.parent
-JOBS, STATE, README = ROOT / "data/jobs.json", ROOT / "data/state.json", ROOT / "README.md"
+JOBS, STATE, BOARDS, README = (ROOT / x for x in ("data/jobs.json", "data/state.json", "data/boards.json", "README.md"))
 
 
 def load(path, default):
@@ -36,38 +38,74 @@ def slot_due(now, slots, last_run):
     return not last_run or datetime.fromisoformat(last_run) < max(passed)
 
 
-def collect(companies):
-    """Read all boards at once. Returns {board id: postings, or None if the board failed}."""
+def board_id(kind, c):
+    return f"{kind}:{c.get('slug') or c['tenant'] + '/' + c['board']}"
+
+
+def roster(companies, known, today):
+    """Every company to read: the hand-picked list plus those discovered on the web (refreshed weekly)."""
+    if not known.get("discovered_on") or known["discovered_on"] < (today - timedelta(days=7)).isoformat():
+        found = discover.companies()
+        for kind, slugs in found.items():
+            before = {x.lower(): x for x in known.get(kind, [])}
+            known[kind] = sorted({**{x.lower(): x for x in slugs}, **before}.values(), key=str.lower)
+        if all(found.values()):
+            known["discovered_on"] = today.isoformat()
     tasks = [(kind, c) for kind, group in companies.items() for c in group]
+    have = {board_id(k, c).lower() for k, c in tasks}
+    for kind in discover.HOSTS:
+        tasks += [(kind, {"slug": x, "name": ""}) for x in known.get(kind, []) if f"{kind}:{x}".lower() not in have]
+    return tasks
+
+
+def collect(tasks):
+    """Read the boards. Returns ({board id: postings, or None if it failed}, {boards that no longer exist})."""
+    gone, refusals = set(), {}
 
     def one(task):
         kind, c = task
-        board = f"{kind}:{c.get('slug') or c['tenant'] + '/' + c['board']}"
+        board = board_id(kind, c)
+        if refusals.get(kind, 0) >= 25:  # the platform is refusing us, so stop asking until the next run
+            return board, None
         try:
             found = sources.READERS[kind](c)
+            refusals[kind] = refusals.get(kind, 0) + 1 if found is None else 0
+        except sources.Gone:
+            gone.add(board)
+            found = None
         except Exception as e:  # one odd board must not stop the others
             print(f"  {board}: {type(e).__name__}: {e}")
             found = None
         for j in found or []:
-            j.update(company=c["name"], security_company=bool(c.get("security_company")), board=board)
+            name = c["name"] or j.get("company") or re.sub(r"[-_.]+|%20", " ", c["slug"]).strip().title()
+            j.update(company=name, security_company=bool(c.get("security_company")), board=board)
         return board, found
 
-    def workday_in_turn():
+    def in_turn(group):
         """All Workday sites share one front door, so read them one by one, in a new order each run."""
-        slow, results, refused = [t for t in tasks if t[0] == "workday"], [], 0
-        random.shuffle(slow)
-        for t in slow:
-            if refused >= 6:  # it is refusing everyone, so stop asking until the next run
-                results.append((f"workday:{t[1]['tenant']}/{t[1]['board']}", None))
+        random.shuffle(group)
+        results, refused = [], 0
+        for t in group:
+            if refused >= 6:
+                results.append((board_id(*t), None))
                 continue
             results.append(one(t))
             refused = refused + 1 if results[-1][1] is None else 0
         return results
 
-    with ThreadPoolExecutor(12) as pool:
-        slow = pool.submit(workday_in_turn)
-        fast = list(pool.map(one, [t for t in tasks if t[0] != "workday"]))
-        return dict(fast + slow.result())
+    def together(group, workers):
+        with ThreadPoolExecutor(workers) as pool:
+            return list(pool.map(one, group))
+
+    # Platforms run side by side, each with its own small number of readers.
+    workers = {"greenhouse": 12, "lever": 4, "ashby": 6}
+    by_kind = {}
+    for t in tasks:
+        by_kind.setdefault(t[0], []).append(t)
+    with ThreadPoolExecutor(len(by_kind) or 1) as pool:
+        waiting = [pool.submit(in_turn, g) if k == "workday" else pool.submit(together, g, workers.get(k, 2))
+                   for k, g in by_kind.items()]
+        return dict(r for w in waiting for r in w.result()), gone
 
 
 def pick(boards, cfg, readings, today):
@@ -106,7 +144,7 @@ def pick(boards, cfg, readings, today):
     return rows, set(raw)
 
 
-def merge(old, rows, raw_keys, boards, now, keep_days, still_open=sources.workday_open):
+def merge(old, rows, raw_keys, boards, now, keep_days, known_boards=None, still_open=sources.workday_open):
     """Compare with last time: add what is new, close what is gone."""
     today, result = now.date().isoformat(), []
     before = {j["key"]: j for j in old}
@@ -122,8 +160,8 @@ def merge(old, rows, raw_keys, boards, now, keep_days, still_open=sources.workda
         if key in raw_keys:
             continue  # still posted, but it no longer passes the rules
         answered = bool(boards.get(j["board"]))
-        if j["board"] not in boards:
-            answered = True  # the company was removed from companies.yml
+        if known_boards is not None and j["board"] not in known_boards:
+            answered = True  # the company's board no longer exists
         elif answered and j["board"].startswith("workday:") and still_open(j["url"]):
             answered = False
         if not answered:
@@ -139,32 +177,50 @@ def main():
     now = datetime.now(ZoneInfo(cfg["timezone"]))
     state = load(STATE, {})
     if "--due" in sys.argv:
-        line = f"due={str(slot_due(now, cfg['slots'], state.get('last_run'))).lower()}"
-        print(line)
+        mode = "full" if slot_due(now, cfg["slots"], state.get("last_full")) else \
+            "quick" if slot_due(now, cfg["quick_slots"], state.get("last_run")) else "none"
+        print(f"mode={mode}")
         if os.environ.get("GITHUB_OUTPUT"):
             with open(os.environ["GITHUB_OUTPUT"], "a") as f:
-                f.write(line + "\n")
+                f.write(f"mode={mode}\n")
         return
 
-    boards = collect(yaml.safe_load((ROOT / "companies.yml").read_text()))
-    failed = sorted(b for b, found in boards.items() if found is None)
-    print(f"boards answered {len(boards) - len(failed)} of {len(boards)}")
-    print("no answer:", ", ".join(failed))
-    if len(failed) > len(boards) / 2:
+    quick = "--quick" in sys.argv
+    known = load(BOARDS, {})
+    everything = roster(yaml.safe_load((ROOT / "companies.yml").read_text()), known, now.date())
+    known_boards = {board_id(k, c) for k, c in everything}
+    hot = set(known.get("hot", []))
+    tasks = [t for t in everything if board_id(*t) in hot or t[0] == "amazon"] if quick else everything
+    boards, gone = collect(tasks)
+    answered = {b: found for b, found in boards.items() if found is not None}
+    failed = sorted(b for b in boards if b not in answered and b not in gone)
+    print(f"{'quick' if quick else 'full'} search: {len(tasks)} boards, {len(answered)} answered, {len(gone)} no longer exist, {len(failed)} failed")
+    print("by platform:", {k: sum(b.startswith(k + ":") for b in answered) for k in sources.READERS})
+    print("failed:", ", ".join(failed[:60]))
+    if len(answered) < len(tasks) * 0.3:
         sys.exit("Most sites did not answer. Keeping the last good list.")
 
     readings = state.get("readings", {})
     rows, raw_keys = pick(boards, cfg, readings, now.date())
     old = load(JOBS, [])
-    jobs = merge(old, rows, raw_keys, boards, now, cfg["keep_closed_days"])
-    known = {j["key"] for j in old}
-    print(f"on the list {sum(not j.get('closed_on') for j in jobs)}, added this run {len(rows.keys() - known)}")
+    jobs = merge(old, rows, raw_keys, boards, now, cfg["keep_closed_days"], known_boards - gone)
+    before = {j["key"] for j in old}
+    print(f"on the list {sum(not j.get('closed_on') for j in jobs)}, added this run {len(rows.keys() - before)}")
 
+    if not quick:
+        for kind in discover.HOSTS:
+            known[kind] = [x for x in known.get(kind, []) if f"{kind}:{x}" not in gone]
+        known["hot"] = sorted((hot & set(failed)) | {b for b, found in answered.items() if not b.startswith(("workday:", "muse:"))
+                              and any(filters.title_ok(j["title"], j["security_company"]) for j in found)})
+        state["last_full"] = now.isoformat(timespec="seconds")
+        state["companies"] = len(answered)
+    state.update(last_run=now.isoformat(timespec="seconds"), failed_boards=failed if not quick else state.get("failed_boards", []),
+                 readings=readings)
     JOBS.parent.mkdir(exist_ok=True)
-    JOBS.write_text(json.dumps(jobs, indent=1, ensure_ascii=False) + "\n")
-    STATE.write_text(json.dumps({"last_run": now.isoformat(timespec="seconds"), "failed_boards": failed,
-                                 "readings": {k: v for k, v in readings.items() if k in raw_keys}}, indent=1) + "\n")
-    render.write(README, jobs, f"{now:%b} {now.day}, {now:%Y at %H:%M %Z}", now.date())
+    for path, data in ((JOBS, jobs), (STATE, state), (BOARDS, known)):
+        path.write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n")
+    checked = f"{now:%b} {now.day}, {now:%Y at %H:%M %Z}"
+    render.write(README, jobs, checked, now.date(), state.get("companies", 0))
 
 
 if __name__ == "__main__":

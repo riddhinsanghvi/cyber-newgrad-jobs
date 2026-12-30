@@ -3,7 +3,7 @@ import json
 import re
 import time
 from datetime import datetime, timezone
-from urllib.parse import urlsplit
+from urllib.parse import urlencode, urlsplit
 
 import requests
 
@@ -13,7 +13,11 @@ HEADERS = {"User-Agent": "cyber-newgrad-jobs (+https://github.com/riddhinsanghvi
 MAX_BYTES = 60_000_000
 
 
-def fetch(url, payload=None):
+class Gone(Exception):
+    """The site says this job board does not exist."""
+
+
+def fetch(url, payload=None, board=False):
     """JSON from a URL, or None. Retries once on a slow or busy host. Never follows redirects."""
     wait = 3
     for attempt in range(2):
@@ -27,6 +31,8 @@ def fetch(url, payload=None):
                         if len(body) > MAX_BYTES:
                             return None
                     return json.loads(body)
+                if board and r.status_code == 404:
+                    raise Gone
                 if r.status_code not in (429, 500, 502, 503, 504):
                     print(f"  HTTP {r.status_code} {url[:110]}")
                     return None
@@ -53,23 +59,32 @@ def _places(items):
 
 
 def greenhouse(c):
-    data = fetch(f"https://boards-api.greenhouse.io/v1/boards/{c['slug']}/jobs?content=true")
+    """The list has no descriptions, which keeps it small. Read one only when the title could qualify."""
+    api = f"https://boards-api.greenhouse.io/v1/boards/{c['slug']}/jobs"
+    data = fetch(api, board=True)
     if not isinstance(data, dict) or "jobs" not in data:
         return None
     out = []
     for j in data["jobs"]:
-        where = (j.get("location") or {}).get("name") or ""
-        if not where or where.strip().lower() in ("remote", "hybrid", "in-office", "distributed"):
-            where = _places([where] + [o.get("location") or o.get("name") for o in j.get("offices") or []])
-        out.append({"title": j.get("title") or "", "location": where,
-                    # The vendor's own address always works; a company's custom link may not.
-                    "url": f"https://job-boards.greenhouse.io/{c['slug']}/jobs/{j['id']}",
-                    "posted": _day(j.get("first_published")), "description": j.get("content") or ""})
+        title, where = j.get("title") or "", (j.get("location") or {}).get("name") or ""
+        job = {"title": title, "location": where, "url": f"https://job-boards.greenhouse.io/{c['slug']}/jobs/{j['id']}",
+               "posted": _day(j.get("first_published")), "description": "", "company": (j.get("company_name") or "").strip()}
+        out.append(job)
+        vague = where.strip().lower() in ("", "remote", "hybrid", "in-office", "distributed")
+        if not filters.worth_reading(title, where if not vague else "Remote", c.get("security_company")):
+            continue
+        full = fetch(f"{api}/{j['id']}")
+        if not full:
+            out.pop()
+            continue
+        job["description"] = full.get("content") or ""
+        if vague:
+            job["location"] = _places([where] + [o.get("location") or o.get("name") for o in full.get("offices") or []])
     return out
 
 
 def lever(c):
-    data = fetch(f"https://api.lever.co/v0/postings/{c['slug']}?mode=json")
+    data = fetch(f"https://api.lever.co/v0/postings/{c['slug']}?mode=json", board=True)
     if not isinstance(data, list):
         return None
     out = []
@@ -87,7 +102,7 @@ def lever(c):
 
 
 def ashby(c):
-    data = fetch(f"https://api.ashbyhq.com/posting-api/job-board/{c['slug']}")
+    data = fetch(f"https://api.ashbyhq.com/posting-api/job-board/{c['slug']}", board=True)
     if not isinstance(data, dict) or "jobs" not in data:
         return None
     out = []
@@ -197,7 +212,28 @@ def amazon(c):
     return out
 
 
-READERS = {"greenhouse": greenhouse, "lever": lever, "ashby": ashby, "workday": workday,
+def muse(c):
+    """The Muse, a job site with a public API, covers employers on any system. Entry level only."""
+    out = []
+    for group in ("Computer and IT", "Software Engineering", "Science and Engineering", "Data and Analytics"):
+        for page in range(60):
+            data = fetch("https://www.themuse.com/api/public/jobs?" + urlencode(
+                {"category": group, "level": "Entry Level", "page": page, "descending": "true"}))
+            if not isinstance(data, dict) or not data.get("results"):
+                break
+            for j in data["results"]:
+                link = (j.get("refs") or {}).get("landing_page") or ""
+                out.append({"title": j.get("name") or "", "url": link, "posted": _day(j.get("publication_date")),
+                            "company": (j.get("company") or {}).get("name") or "",
+                            "location": _places(x.get("name") for x in j.get("locations") or []),
+                            "description": j.get("contents") or "", "entry_level": True})
+            if page + 1 >= data.get("page_count", 0):
+                break
+            time.sleep(0.5)
+    return out or None
+
+
+READERS = {"muse": muse, "greenhouse": greenhouse, "lever": lever, "ashby": ashby, "workday": workday,
            "smartrecruiters": smartrecruiters, "amazon": amazon}
 
 
