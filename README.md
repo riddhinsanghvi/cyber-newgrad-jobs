@@ -104,8 +104,8 @@ US cybersecurity jobs for new graduates and people with 0 to 2 years of experien
 
 ## How it works
 
-1. **Discover.** Once a week, [discover.py](agent/discover.py) looks in [Common Crawl](https://commoncrawl.org), a free public index of the web, for every company with a Greenhouse, Lever or Ashby job page. No one has to list them.
-2. **Read.** [sources.py](agent/sources.py) reads those boards, plus Amazon, The Muse, and the Workday and SmartRecruiters sites in [companies.yml](companies.yml). Full search at 7 am and 6 pm. Quick search about every two hours, covering companies that recently had a security job. GitHub can start scheduled runs late.
+1. **Discover.** At each full search, [discover.py](agent/discover.py) looks in [Common Crawl](https://commoncrawl.org), a free public index of the web, for every company with a Greenhouse, Lever or Ashby job page. No one has to list them. It works through the index in steps, so the number of companies grows over the first days.
+2. **Read.** [sources.py](agent/sources.py) reads those boards, plus Amazon and the Workday and SmartRecruiters sites in [companies.yml](companies.yml). Full search at 7 am and 6 pm. Quick search about every two hours, covering companies that recently had a security job. GitHub can start scheduled runs late.
 3. **Judge.** [filters.py](agent/filters.py) keeps US cybersecurity jobs that are not senior and ask for 2 years or less. A plain title like "Security Engineer" gets in only if its description says 2 years or less.
 4. **Second opinion (optional).** With an `ANTHROPIC_API_KEY` repo secret, Claude reads each new posting and can reject it ([reader.py](agent/reader.py)).
 5. **Publish.** New jobs are added. A job missing from its board twice in a row moves to Closed. If a site does not answer, its jobs stay.

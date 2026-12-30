@@ -594,6 +594,3 @@ smartrecruiters:
 amazon:
 - name: Amazon
   slug: security
-muse:
-- name: ""
-  slug: entry-level

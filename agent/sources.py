@@ -1,9 +1,10 @@
 """Read job boards. Each function returns a list of postings, or None if the board did not answer."""
 import json
 import re
+import threading
 import time
 from datetime import datetime, timezone
-from urllib.parse import urlencode, urlsplit
+from urllib.parse import urlsplit
 
 import requests
 
@@ -11,6 +12,20 @@ from . import filters
 
 HEADERS = {"User-Agent": "cyber-newgrad-jobs (+https://github.com/riddhinsanghvi/cyber-newgrad-jobs)"}
 MAX_BYTES = 60_000_000
+
+
+# Smallest gap between two requests to the same service, in seconds.
+PACE = {"boards-api.greenhouse.io": 0.35, "api.lever.co": 0.35, "api.ashbyhq.com": 0.25}
+_next, _lock = {}, threading.Lock()
+
+
+def _take_turn(url):
+    host = urlsplit(url).netloc
+    if host in PACE:
+        with _lock:
+            at = max(time.monotonic(), _next.get(host, 0))
+            _next[host] = at + PACE[host]
+        time.sleep(max(0, at - time.monotonic()))
 
 
 class Gone(Exception):
@@ -21,6 +36,7 @@ def fetch(url, payload=None, board=False):
     """JSON from a URL, or None. Retries once on a slow or busy host. Never follows redirects."""
     wait = 3
     for attempt in range(2):
+        _take_turn(url)
         try:
             with requests.request("POST" if payload else "GET", url, json=payload, headers=HEADERS,
                                   timeout=(10, 40), allow_redirects=False, stream=True) as r:
@@ -212,28 +228,7 @@ def amazon(c):
     return out
 
 
-def muse(c):
-    """The Muse, a job site with a public API, covers employers on any system. Entry level only."""
-    out = []
-    for group in ("Computer and IT", "Software Engineering", "Science and Engineering", "Data and Analytics"):
-        for page in range(60):
-            data = fetch("https://www.themuse.com/api/public/jobs?" + urlencode(
-                {"category": group, "level": "Entry Level", "page": page, "descending": "true"}))
-            if not isinstance(data, dict) or not data.get("results"):
-                break
-            for j in data["results"]:
-                link = (j.get("refs") or {}).get("landing_page") or ""
-                out.append({"title": j.get("name") or "", "url": link, "posted": _day(j.get("publication_date")),
-                            "company": (j.get("company") or {}).get("name") or "",
-                            "location": _places(x.get("name") for x in j.get("locations") or []),
-                            "description": j.get("contents") or "", "entry_level": True})
-            if page + 1 >= data.get("page_count", 0):
-                break
-            time.sleep(0.5)
-    return out or None
-
-
-READERS = {"muse": muse, "greenhouse": greenhouse, "lever": lever, "ashby": ashby, "workday": workday,
+READERS = {"greenhouse": greenhouse, "lever": lever, "ashby": ashby, "workday": workday,
            "smartrecruiters": smartrecruiters, "amazon": amazon}
 
 

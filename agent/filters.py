@@ -202,7 +202,7 @@ def judge(job, max_years=2, include_internships=False):
         return "", "years"
     if not kind:
         # "Security Engineer" with no level: only the description can prove it is junior.
-        if years is None and not job.get("entry_level"):
+        if years is None:
             return "", "level not stated"
         kind = "early"
     return kind, ""

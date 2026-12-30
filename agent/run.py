@@ -42,15 +42,11 @@ def board_id(kind, c):
     return f"{kind}:{c.get('slug') or c['tenant'] + '/' + c['board']}"
 
 
-def roster(companies, known, today):
-    """Every company to read: the hand-picked list plus those discovered on the web (refreshed weekly)."""
-    if not known.get("discovered_on") or known["discovered_on"] < (today - timedelta(days=7)).isoformat():
-        found = discover.companies()
-        for kind, slugs in found.items():
-            before = {x.lower(): x for x in known.get(kind, [])}
-            known[kind] = sorted({**{x.lower(): x for x in slugs}, **before}.values(), key=str.lower)
-        if all(found.values()):
-            known["discovered_on"] = today.isoformat()
+def roster(companies, known, explore=True):
+    """Every company to read: the hand-picked list plus those discovered on the web."""
+    if explore:
+        for kind, slugs in discover.explore(known.setdefault("index_progress", {})).items():
+            known[kind] = sorted({x.lower(): x for x in [*slugs, *known.get(kind, [])]}.values(), key=str.lower)
     tasks = [(kind, c) for kind, group in companies.items() for c in group]
     have = {board_id(k, c).lower() for k, c in tasks}
     for kind in discover.HOSTS:
@@ -94,11 +90,12 @@ def collect(tasks):
         return results
 
     def together(group, workers):
+        random.shuffle(group)  # if a site stops us halfway, a different half is missed each time
         with ThreadPoolExecutor(workers) as pool:
             return list(pool.map(one, group))
 
     # Platforms run side by side, each with its own small number of readers.
-    workers = {"greenhouse": 12, "lever": 4, "ashby": 6}
+    workers = {"greenhouse": 6, "lever": 3, "ashby": 4}
     by_kind = {}
     for t in tasks:
         by_kind.setdefault(t[0], []).append(t)
@@ -187,7 +184,7 @@ def main():
 
     quick = "--quick" in sys.argv
     known = load(BOARDS, {})
-    everything = roster(yaml.safe_load((ROOT / "companies.yml").read_text()), known, now.date())
+    everything = roster(yaml.safe_load((ROOT / "companies.yml").read_text()), known, explore=not quick)
     known_boards = {board_id(k, c) for k, c in everything}
     hot = set(known.get("hot", []))
     tasks = [t for t in everything if board_id(*t) in hot or t[0] == "amazon"] if quick else everything
@@ -208,9 +205,10 @@ def main():
     print(f"on the list {sum(not j.get('closed_on') for j in jobs)}, added this run {len(rows.keys() - before)}")
 
     if not quick:
+        known.pop("discovered_on", None)
         for kind in discover.HOSTS:
             known[kind] = [x for x in known.get(kind, []) if f"{kind}:{x}" not in gone]
-        known["hot"] = sorted((hot & set(failed)) | {b for b, found in answered.items() if not b.startswith(("workday:", "muse:"))
+        known["hot"] = sorted((hot & set(failed)) | {b for b, found in answered.items() if not b.startswith("workday:")
                               and any(filters.title_ok(j["title"], j["security_company"]) for j in found)})
         state["last_full"] = now.isoformat(timespec="seconds")
         state["companies"] = len(answered)
