@@ -570,6 +570,21 @@
   "first_seen": "2026-12-29T17:43-08:00"
  },
  {
+  "key": "gh:6260926004",
+  "company": "Snorkel AI",
+  "title": "Research Scientist, Open Benchmarks Red Team",
+  "location": "New York City, NY (Hybrid); San Francisco, CA (Hybrid)",
+  "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6260926004",
+  "level": "early",
+  "category": "Offensive Security",
+  "stars": 3,
+  "clearance": false,
+  "no_sponsorship": false,
+  "posted": "2026-11-13",
+  "board": "greenhouse:snorkelai",
+  "first_seen": "2026-12-30T09:15-08:00"
+ },
+ {
   "key": "gh:6267351004",
   "company": "Alpaca",
   "title": "Digital Assets Security Engineer",
@@ -582,7 +597,8 @@
   "no_sponsorship": false,
   "posted": "2026-11-23",
   "board": "greenhouse:alpaca",
-  "first_seen": "2026-12-29T17:43-08:00"
+  "first_seen": "2026-12-29T17:43-08:00",
+  "misses": 1
  },
  {
   "key": "gh:6303357004",
@@ -1650,6 +1666,36 @@
   "first_seen": "2026-12-29T12:55-08:00"
  },
  {
+  "key": "wd:bah:r0254275",
+  "company": "Booz Allen Hamilton",
+  "title": "Cyber Security Engineer",
+  "location": "MacDill AFB, FL; Tampa, FL",
+  "url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/MacDill-AFB-FL/Cyber-Security-Engineer_R0254275",
+  "level": "early",
+  "category": "Security Engineering",
+  "stars": 2,
+  "clearance": true,
+  "no_sponsorship": false,
+  "posted": "2026-12-28",
+  "board": "workday:bah/BAH_Jobs",
+  "first_seen": "2026-12-30T09:15-08:00"
+ },
+ {
+  "key": "wd:boeing:jr2026520870",
+  "company": "Boeing",
+  "title": "Product Security Engineer (Product Security Engineer)",
+  "location": "USA - Berkeley, MO",
+  "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Product-Security-Engineer--Product-Security-Engineer-_JR2026520870",
+  "level": "early",
+  "category": "AppSec and Product Security",
+  "stars": 3,
+  "clearance": true,
+  "no_sponsorship": true,
+  "posted": "2026-10-20",
+  "board": "workday:boeing/EXTERNAL_CAREERS",
+  "first_seen": "2026-12-30T09:15-08:00"
+ },
+ {
   "key": "wd:ghr:26047074",
   "company": "Bank of America",
   "title": "Identity & Access Management (IAM) Authentication, Authorization & AI Governance Analyst",
@@ -1663,6 +1709,66 @@
   "posted": "2026-12-23",
   "board": "workday:ghr/Lateral-US",
   "first_seen": "2026-12-29T12:55-08:00"
+ },
+ {
+  "key": "wd:motorolasolutions:r69854",
+  "company": "Motorola Solutions",
+  "title": "Security Operations Center (SOC) Analyst I (Night Shift)",
+  "location": "San Antonio, TX",
+  "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/San-Antonio-TX/Security-Operations-Center--SOC--Analyst-I--Night-Shift-_R69854",
+  "level": "early",
+  "category": "SOC and Detection",
+  "stars": 1,
+  "clearance": true,
+  "no_sponsorship": true,
+  "posted": "2026-11-18",
+  "board": "workday:motorolasolutions/Careers",
+  "first_seen": "2026-12-30T09:15-08:00"
+ },
+ {
+  "key": "wd:ngc:r10265222",
+  "company": "Northrop Grumman",
+  "title": "Associate Cybersecurity Analyst - Roy Utah",
+  "location": "United States-Utah-Roy",
+  "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Utah-Roy/Associate-Cybersecurity-Analyst---Roy-Utah_R10265222",
+  "level": "early",
+  "category": "Security Engineering",
+  "stars": 2,
+  "clearance": true,
+  "no_sponsorship": false,
+  "posted": "2026-12-24",
+  "board": "workday:ngc/Northrop_Grumman_External_Site",
+  "first_seen": "2026-12-30T09:15-08:00"
+ },
+ {
+  "key": "wd:nvidia:jr2025894",
+  "company": "NVIDIA",
+  "title": "Research Scientist, AI and Systems Security - PhD New College Grad 2026",
+  "location": "US, MA, Westford; US, CA, Santa Clara",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-MA-Westford/Research-Scientist--AI-and-Systems-Security---PhD-New-College-Grad-2026_JR2025894",
+  "level": "newgrad",
+  "category": "AI Security",
+  "stars": 1,
+  "clearance": false,
+  "no_sponsorship": false,
+  "posted": "2026-11-25",
+  "board": "workday:nvidia/NVIDIAExternalCareerSite",
+  "first_seen": "2026-12-30T09:15-08:00"
+ },
+ {
+  "key": "wd:travelers:r-52096",
+  "company": "Travelers",
+  "title": "Technical Product Owner (IAM - Cybersecurity)",
+  "location": "GA - Atlanta; CT - Hartford; MN - St. Paul",
+  "url": "https://travelers.wd5.myworkdayjobs.com/External/job/GA---Atlanta/Technical-Product-Owner--IAM---Cybersecurity-_R-52096",
+  "level": "early",
+  "category": "Identity",
+  "stars": 1,
+  "clearance": false,
+  "no_sponsorship": true,
+  "posted": "2026-12-03",
+  "board": "workday:travelers/External",
+  "first_seen": "2026-12-30T09:15-08:00"
  },
  {
   "key": "www.amazon.jobs/en/jobs/10629902/security-engineer-ii-amz10563810",
