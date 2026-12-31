@@ -150,6 +150,21 @@
   "first_seen": "2026-12-29T17:43-08:00"
  },
  {
+  "key": "c5610044-4461-40cd-857e-b783f3487f29",
+  "company": "Endex",
+  "title": "Security Engineer",
+  "location": "New York City, United States",
+  "url": "https://jobs.ashbyhq.com/endex/c5610044-4461-40cd-857e-b783f3487f29",
+  "level": "early",
+  "category": "Security Engineering",
+  "stars": 2,
+  "clearance": false,
+  "no_sponsorship": false,
+  "posted": "2026-11-10",
+  "board": "ashby:endex",
+  "first_seen": "2026-12-31T10:58-08:00"
+ },
+ {
   "key": "dc1e73a4-3cb8-4269-82b5-fdc6495b7e83",
   "company": "Sentry",
   "title": "Security Engineer, Application Security",
@@ -163,6 +178,21 @@
   "posted": "2026-08-26",
   "board": "ashby:sentry",
   "first_seen": "2026-12-29T12:55-08:00"
+ },
+ {
+  "key": "ee3e313b-d6fc-4af9-bc2e-e18a6ff4c42b",
+  "company": "Rillet",
+  "title": "Founding GRC Analyst",
+  "location": "New York City, United States; San Francisco, United States",
+  "url": "https://jobs.ashbyhq.com/rillet/ee3e313b-d6fc-4af9-bc2e-e18a6ff4c42b",
+  "level": "early",
+  "category": "GRC and Risk",
+  "stars": 1,
+  "clearance": false,
+  "no_sponsorship": false,
+  "posted": "2026-11-16",
+  "board": "ashby:rillet",
+  "first_seen": "2026-12-31T10:58-08:00"
  },
  {
   "key": "fe1d3543-ed81-4d64-bf14-e5bbadf5cb00",

@@ -8,7 +8,7 @@ US cybersecurity jobs for new graduates and people with 0 to 2 years of experien
 
 <!-- JOBS_START -->
 
-**5** new grad · **110** early career · **2** new since yesterday · **4,403** company job boards read · last checked Dec 31, 2026 at 03:32 PST
+**5** new grad · **112** early career · **2** new since yesterday · **4,936** company job boards read · last checked Dec 31, 2026 at 10:58 PST
 
 ## New since yesterday (2)
 
@@ -27,7 +27,7 @@ US cybersecurity jobs for new graduates and people with 0 to 2 years of experien
 | ★ | NVIDIA | Research Scientist, AI and Systems Security - PhD New College Grad 2026<br><sub>AI Security</sub> | US, MA, Westford; US, CA, Santa Clara | Nov 25 | <a href="https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-MA-Westford/Research-Scientist--AI-and-Systems-Security---PhD-New-College-Grad-2026_JR2025894">Apply</a> |
 | ★ | Charles River Associates | (2027 Bachelor's/Master's graduates) Cyber &amp; Forensic Technology Consulting Analyst/Associate<br><sub>Forensics</sub> | Boston, MA, United States; Chicago, IL, United States; Dallas, Texas, United States; Ne... | Jul 14 | <a href="https://job-boards.greenhouse.io/charlesriverassociates/jobs/8053945">Apply</a> |
 
-## Early career (110)
+## Early career (112)
 
 | Fit | Company | Role | Location | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
@@ -88,6 +88,7 @@ US cybersecurity jobs for new graduates and people with 0 to 2 years of experien
 | ★★ | SpaceX | Security Engineer (Detection Engineering) 🇺🇸<br><sub>SOC and Detection</sub> | Palo Alto, CA | Nov 24 | <a href="https://job-boards.greenhouse.io/spacex/jobs/8959556002">Apply</a> |
 | ★★ | Pendo | Associate Security Engineer<br><sub>Security Engineering</sub> | Raleigh, NC | Nov 23 | <a href="https://job-boards.greenhouse.io/pendo/jobs/8940085002">Apply</a> |
 | ★★ | Mach Industries | Security Engineer 🇺🇸 🚫<br><sub>Security Engineering</sub> | Huntington Beach, California, United States | Nov 15 | <a href="https://job-boards.greenhouse.io/machindustries/jobs/4507989009">Apply</a> |
+| ★★ | Endex | Security Engineer<br><sub>Security Engineering</sub> | New York City, United States | Nov 10 | <a href="https://jobs.ashbyhq.com/endex/c5610044-4461-40cd-857e-b783f3487f29">Apply</a> |
 | ★★ | Vast | Information Security Analyst<br><sub>Security Engineering</sub> | Long Beach, California, United States | Nov 10 | <a href="https://job-boards.greenhouse.io/vast/jobs/4728775006">Apply</a> |
 | ★★ | Sand Tech Holdings Limited | Cloud Security Engineer<br><sub>Cloud and Infrastructure Security</sub> | USA | Nov 10 | <a href="https://job-boards.greenhouse.io/sandtechholdingslimited/jobs/5027944101">Apply</a> |
 | ★★ | Tanium | Software Engineer II, AI Security<br><sub>AI Security</sub> | Durham, NC (Hybrid) | Nov 6 | <a href="https://job-boards.greenhouse.io/tanium/jobs/8359784">Apply</a> |
@@ -128,6 +129,7 @@ US cybersecurity jobs for new graduates and people with 0 to 2 years of experien
 | ★ | FastSpring | Security and Technology Specialist<br><sub>Security Engineering</sub> | Santa Barbara, California, United States | Nov 25 | <a href="https://job-boards.greenhouse.io/fastspring/jobs/6270392004">Apply</a> |
 | ★ | SpaceX | Network Security Administrator 🇺🇸<br><sub>Cloud and Infrastructure Security</sub> | Starbase, TX; Bastrop, TX | Nov 24 | <a href="https://job-boards.greenhouse.io/spacex/jobs/8959579002">Apply</a> <a href="https://job-boards.greenhouse.io/spacex/jobs/8959583002">2</a> |
 | ★ | Motorola Solutions | Security Operations Center (SOC) Analyst I (Night Shift) 🇺🇸 🚫<br><sub>SOC and Detection</sub> | San Antonio, TX | Nov 18 | <a href="https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/San-Antonio-TX/Security-Operations-Center--SOC--Analyst-I--Night-Shift-_R69854">Apply</a> |
+| ★ | Rillet | Founding GRC Analyst<br><sub>GRC and Risk</sub> | New York City, United States; San Francisco, United States | Nov 16 | <a href="https://jobs.ashbyhq.com/rillet/ee3e313b-d6fc-4af9-bc2e-e18a6ff4c42b">Apply</a> |
 | ★ | AGE Solutions | Security Control Assessor, Jr 🇺🇸<br><sub>GRC and Risk</sub> | Alexandria, Virginia, United States, Chambersburg, Pennsylvania, United States, Fort Me... | Nov 9 | <a href="https://job-boards.greenhouse.io/agecareers/jobs/5477091008">Apply</a> |
 | ★ | OpenZeppelin | IT &amp; Security Support Analyst<br><sub>Security Engineering</sub> | Remote | Nov 9 | <a href="https://job-boards.greenhouse.io/openzeppelin/jobs/8199598003">Apply</a> |
 | ★ | Tanium | Applied AI Engineer II<br><sub>Engineering at a security company</sub> | Addison, TX (Hybrid); Durham, NC (Hybrid) | Nov 6 | <a href="https://job-boards.greenhouse.io/tanium/jobs/8335147">Apply</a> |
