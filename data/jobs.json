@@ -1,5 +1,20 @@
 [
  {
+  "key": "03326a1d-f7de-4c71-a4e0-68b575d43ec0",
+  "company": "Headway",
+  "title": "Security Engineer (Product)",
+  "location": "Remote, United States",
+  "url": "https://jobs.ashbyhq.com/headway/03326a1d-f7de-4c71-a4e0-68b575d43ec0",
+  "level": "early",
+  "category": "Security Engineering",
+  "stars": 3,
+  "clearance": false,
+  "no_sponsorship": false,
+  "posted": "2026-10-08",
+  "board": "ashby:headway",
+  "first_seen": "2026-12-30T19:38-08:00"
+ },
+ {
   "key": "2887def2-f6d8-44fb-b6c4-976329de7d5f",
   "company": "Snowflake",
   "title": "Software Engineer - Trust & Platform Security",
@@ -60,6 +75,21 @@
   "first_seen": "2026-12-29T12:57-08:00"
  },
  {
+  "key": "373a16fe-81e1-4cf9-8966-43bc16d921fa",
+  "company": "Headway",
+  "title": "Security Engineer (Detection & Response)",
+  "location": "Remote, United States",
+  "url": "https://jobs.ashbyhq.com/headway/373a16fe-81e1-4cf9-8966-43bc16d921fa",
+  "level": "early",
+  "category": "SOC and Detection",
+  "stars": 3,
+  "clearance": false,
+  "no_sponsorship": false,
+  "posted": "2026-11-03",
+  "board": "ashby:headway",
+  "first_seen": "2026-12-30T19:38-08:00"
+ },
+ {
   "key": "42f140f6-8eab-49f4-bdb1-5091c1d6f4e2",
   "company": "Amplitude",
   "title": "Security Engineer II",
@@ -73,6 +103,21 @@
   "posted": "2026-12-14",
   "board": "ashby:amplitude",
   "first_seen": "2026-12-29T17:43-08:00"
+ },
+ {
+  "key": "6264db15-dba3-4b63-89ef-662599cf32db",
+  "company": "Cowboyspace",
+  "title": "Security Engineer",
+  "location": "San Carlos, California, United States",
+  "url": "https://jobs.ashbyhq.com/cowboyspace/6264db15-dba3-4b63-89ef-662599cf32db",
+  "level": "early",
+  "category": "Security Engineering",
+  "stars": 3,
+  "clearance": true,
+  "no_sponsorship": false,
+  "posted": "2026-12-09",
+  "board": "ashby:cowboyspace",
+  "first_seen": "2026-12-30T19:38-08:00"
  },
  {
   "key": "6c85c68b-214e-406e-9b08-663b4c1d493a",
@@ -148,6 +193,36 @@
   "posted": "2026-11-15",
   "board": "greenhouse:machindustries",
   "first_seen": "2026-12-29T17:43-08:00"
+ },
+ {
+  "key": "gh:4531617009",
+  "company": "Surgery Partners",
+  "title": "Associate Security Engineer",
+  "location": "Brentwood, Tennessee, United States",
+  "url": "https://job-boards.greenhouse.io/surgerypartners/jobs/4531617009",
+  "level": "early",
+  "category": "Security Engineering",
+  "stars": 2,
+  "clearance": false,
+  "no_sponsorship": false,
+  "posted": "2026-12-03",
+  "board": "greenhouse:surgerypartners",
+  "first_seen": "2026-12-30T19:38-08:00"
+ },
+ {
+  "key": "gh:4541043009",
+  "company": "Voyager Technologies, Inc.",
+  "title": "IT & Cybersecurity Business Process Administrator",
+  "location": "Remote - United States",
+  "url": "https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4541043009",
+  "level": "early",
+  "category": "Security Engineering",
+  "stars": 1,
+  "clearance": false,
+  "no_sponsorship": false,
+  "posted": "2026-12-09",
+  "board": "greenhouse:voyagertechnologiesinc",
+  "first_seen": "2026-12-30T19:38-08:00"
  },
  {
   "key": "gh:4546977009",
@@ -255,6 +330,36 @@
   "first_seen": "2026-12-29T16:25-08:00"
  },
  {
+  "key": "gh:4728775006",
+  "company": "Vast",
+  "title": "Information Security Analyst",
+  "location": "Long Beach, California, United States",
+  "url": "https://job-boards.greenhouse.io/vast/jobs/4728775006",
+  "level": "early",
+  "category": "Security Engineering",
+  "stars": 2,
+  "clearance": false,
+  "no_sponsorship": false,
+  "posted": "2026-11-10",
+  "board": "greenhouse:vast",
+  "first_seen": "2026-12-30T19:38-08:00"
+ },
+ {
+  "key": "gh:4737881006",
+  "company": "STR",
+  "title": "Cyber RF Hardware Engineer",
+  "location": "Woburn, MA",
+  "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4737881006",
+  "level": "early",
+  "category": "Security Engineering",
+  "stars": 1,
+  "clearance": true,
+  "no_sponsorship": false,
+  "posted": "2026-12-21",
+  "board": "greenhouse:systemstechnologyresearch",
+  "first_seen": "2026-12-30T19:38-08:00"
+ },
+ {
   "key": "gh:4738354006",
   "company": "Accenture Federal Services",
   "title": "Digital Forensics Engineer",
@@ -300,6 +405,21 @@
   "first_seen": "2026-12-29T16:25-08:00"
  },
  {
+  "key": "gh:5027944101",
+  "company": "Sand Tech Holdings Limited",
+  "title": "Cloud Security Engineer",
+  "location": "USA",
+  "url": "https://job-boards.greenhouse.io/sandtechholdingslimited/jobs/5027944101",
+  "level": "early",
+  "category": "Cloud and Infrastructure Security",
+  "stars": 2,
+  "clearance": false,
+  "no_sponsorship": false,
+  "posted": "2026-11-10",
+  "board": "greenhouse:sandtechholdingslimited",
+  "first_seen": "2026-12-30T19:38-08:00"
+ },
+ {
   "key": "gh:5260387007",
   "company": "Anduril",
   "title": "Mission Software Engineer, Mission Systems, Cyber Security",
@@ -313,6 +433,21 @@
   "posted": "2026-10-07",
   "board": "greenhouse:andurilindustries",
   "first_seen": "2026-12-29T12:55-08:00"
+ },
+ {
+  "key": "gh:5270390007",
+  "company": "True Anomaly",
+  "title": "Mission Security Administrator II",
+  "location": "Denver, CO; Long Beach, CA",
+  "url": "https://job-boards.greenhouse.io/trueanomalyinc/jobs/5270390007",
+  "level": "early",
+  "category": "Security Engineering",
+  "stars": 1,
+  "clearance": true,
+  "no_sponsorship": false,
+  "posted": "2026-10-20",
+  "board": "greenhouse:trueanomalyinc",
+  "first_seen": "2026-12-30T19:38-08:00"
  },
  {
   "key": "gh:5270684007",
@@ -433,6 +568,66 @@
   "posted": "2026-09-23",
   "board": "greenhouse:botauto",
   "first_seen": "2026-12-29T16:25-08:00"
+ },
+ {
+  "key": "gh:5437181008",
+  "company": "Via Logic LLC",
+  "title": "Security Analyst [U.S. Citizenship, Secret or Top Secret Clearance Required]",
+  "location": "Ashburn, VA",
+  "url": "https://job-boards.greenhouse.io/vialogic/jobs/5437181008",
+  "level": "early",
+  "category": "Security Engineering",
+  "stars": 2,
+  "clearance": true,
+  "no_sponsorship": false,
+  "posted": "2026-09-28",
+  "board": "greenhouse:vialogic",
+  "first_seen": "2026-12-30T19:38-08:00"
+ },
+ {
+  "key": "gh:5437185008",
+  "company": "Via Logic LLC",
+  "title": "DevSecOps Engineer [U.S Citizenship, Secret or Top Secret Clearance Required]",
+  "location": "Ashburn, VA",
+  "url": "https://job-boards.greenhouse.io/vialogic/jobs/5437185008",
+  "level": "early",
+  "category": "AppSec and Product Security",
+  "stars": 3,
+  "clearance": true,
+  "no_sponsorship": false,
+  "posted": "2026-09-28",
+  "board": "greenhouse:vialogic",
+  "first_seen": "2026-12-30T19:38-08:00"
+ },
+ {
+  "key": "gh:5437189008",
+  "company": "Via Logic LLC",
+  "title": "Cloud Security Engineer [U.S. Citizenship & CBP BI – High Trust Required]",
+  "location": "Ashburn, VA",
+  "url": "https://job-boards.greenhouse.io/vialogic/jobs/5437189008",
+  "level": "early",
+  "category": "Cloud and Infrastructure Security",
+  "stars": 2,
+  "clearance": false,
+  "no_sponsorship": false,
+  "posted": "2026-09-28",
+  "board": "greenhouse:vialogic",
+  "first_seen": "2026-12-30T19:38-08:00"
+ },
+ {
+  "key": "gh:5437194008",
+  "company": "Via Logic LLC",
+  "title": "Security Engineer [U.S. Citizenship, Secret or Top Secret Clearance Required]",
+  "location": "Ashburn, VA",
+  "url": "https://job-boards.greenhouse.io/vialogic/jobs/5437194008",
+  "level": "early",
+  "category": "Security Engineering",
+  "stars": 2,
+  "clearance": true,
+  "no_sponsorship": false,
+  "posted": "2026-09-28",
+  "board": "greenhouse:vialogic",
+  "first_seen": "2026-12-30T19:38-08:00"
  },
  {
   "key": "gh:5477091008",
@@ -602,6 +797,21 @@
   "closed_on": "2026-12-30"
  },
  {
+  "key": "gh:6270392004",
+  "company": "FastSpring",
+  "title": "Security and Technology Specialist",
+  "location": "Santa Barbara, California, United States",
+  "url": "https://job-boards.greenhouse.io/fastspring/jobs/6270392004",
+  "level": "early",
+  "category": "Security Engineering",
+  "stars": 1,
+  "clearance": false,
+  "no_sponsorship": false,
+  "posted": "2026-11-25",
+  "board": "greenhouse:fastspring",
+  "first_seen": "2026-12-30T19:38-08:00"
+ },
+ {
   "key": "gh:6303357004",
   "company": "Two Six Technologies",
   "title": "Vulnerability Researcher",
@@ -662,6 +872,21 @@
   "first_seen": "2026-12-29T16:25-08:00"
  },
  {
+  "key": "gh:8196645003",
+  "company": "Vestwell",
+  "title": "Application Security Engineer",
+  "location": "New York, NY | Austin, TX | King of Prussia, PA | Scottsdale, AZ",
+  "url": "https://job-boards.greenhouse.io/vestwell/jobs/8196645003",
+  "level": "early",
+  "category": "AppSec and Product Security",
+  "stars": 3,
+  "clearance": false,
+  "no_sponsorship": false,
+  "posted": "2026-11-05",
+  "board": "greenhouse:vestwell",
+  "first_seen": "2026-12-30T19:38-08:00"
+ },
+ {
   "key": "gh:8199598003",
   "company": "OpenZeppelin",
   "title": "IT & Security Support Analyst",
@@ -690,6 +915,21 @@
   "posted": "2026-09-14",
   "board": "greenhouse:appian",
   "first_seen": "2026-12-29T16:25-08:00"
+ },
+ {
+  "key": "gh:8235819003",
+  "company": "Fusion Worldwide",
+  "title": "Endpoint Security & Vulnerability Analyst",
+  "location": "Boston, MA",
+  "url": "https://job-boards.greenhouse.io/fusionworldwide/jobs/8235819003",
+  "level": "early",
+  "category": "Offensive Security",
+  "stars": 3,
+  "clearance": false,
+  "no_sponsorship": false,
+  "posted": "2026-12-15",
+  "board": "greenhouse:fusionworldwide",
+  "first_seen": "2026-12-30T19:38-08:00"
  },
  {
   "key": "gh:8243737",
@@ -1517,6 +1757,21 @@
   "first_seen": "2026-12-29T12:55-08:00"
  },
  {
+  "key": "gh:8973362002",
+  "company": "SpaceX",
+  "title": "Cyber Assurance Analyst - GRC | Third Party Risk Management (TPRM)",
+  "location": "Palo Alto, CA",
+  "url": "https://job-boards.greenhouse.io/spacex/jobs/8973362002",
+  "level": "early",
+  "category": "GRC and Risk",
+  "stars": 1,
+  "clearance": true,
+  "no_sponsorship": false,
+  "posted": "2026-12-30",
+  "board": "greenhouse:spacex",
+  "first_seen": "2026-12-30T19:38-08:00"
+ },
+ {
   "key": "gh:8978188002",
   "company": "DISCO",
   "title": "IT Security Analyst- US",
@@ -1590,6 +1845,21 @@
   "posted": "2026-12-11",
   "board": "greenhouse:alphasense",
   "first_seen": "2026-12-29T16:25-08:00"
+ },
+ {
+  "key": "gh:8989722002",
+  "company": "Kalles Group",
+  "title": "Consultant - Security Advisor (AI Threats and Program)",
+  "location": "Seattle, WA",
+  "url": "https://job-boards.greenhouse.io/kallesgroup/jobs/8989722002",
+  "level": "early",
+  "category": "AI Security",
+  "stars": 1,
+  "clearance": false,
+  "no_sponsorship": false,
+  "posted": "2026-12-16",
+  "board": "greenhouse:kallesgroup",
+  "first_seen": "2026-12-30T19:38-08:00"
  },
  {
   "key": "gh:8989833002",
