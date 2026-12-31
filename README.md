@@ -8,14 +8,12 @@ US cybersecurity jobs for new graduates and people with 0 to 2 years of experien
 
 <!-- JOBS_START -->
 
-**5** new grad · **111** early career · **4** new since yesterday · **4,403** company job boards read · last checked Dec 30, 2026 at 19:38 PST
+**5** new grad · **110** early career · **2** new since yesterday · **4,403** company job boards read · last checked Dec 31, 2026 at 03:32 PST
 
-## New since yesterday (4)
+## New since yesterday (2)
 
 | Fit | Company | Role | Location | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
-| ★★★ | Two Six Technologies | Vulnerability Researcher 🇺🇸<br><sub>Offensive Security</sub> | Arlington, Virginia | Dec 28 | <a href="https://job-boards.greenhouse.io/twosixtechnologies/jobs/6303357004">Apply</a> |
-| ★★ | SpaceX | Security Engineer (Blue Team) 🇺🇸<br><sub>Security Engineering</sub> | Redmond, WA | Dec 28 | <a href="https://job-boards.greenhouse.io/spacex/jobs/9000399002">Apply</a> |
 | ★★ | Booz Allen Hamilton | Cyber Security Engineer 🇺🇸<br><sub>Security Engineering</sub> | MacDill AFB, FL; Tampa, FL | Dec 28 | <a href="https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/MacDill-AFB-FL/Cyber-Security-Engineer_R0254275">Apply</a> |
 | ★ | SpaceX | Cyber Assurance Analyst - GRC &#124; Third Party Risk Management (TPRM) 🇺🇸<br><sub>GRC and Risk</sub> | Palo Alto, CA | Dec 30 | <a href="https://job-boards.greenhouse.io/spacex/jobs/8973362002">Apply</a> |
 
@@ -29,7 +27,7 @@ US cybersecurity jobs for new graduates and people with 0 to 2 years of experien
 | ★ | NVIDIA | Research Scientist, AI and Systems Security - PhD New College Grad 2026<br><sub>AI Security</sub> | US, MA, Westford; US, CA, Santa Clara | Nov 25 | <a href="https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-MA-Westford/Research-Scientist--AI-and-Systems-Security---PhD-New-College-Grad-2026_JR2025894">Apply</a> |
 | ★ | Charles River Associates | (2027 Bachelor's/Master's graduates) Cyber &amp; Forensic Technology Consulting Analyst/Associate<br><sub>Forensics</sub> | Boston, MA, United States; Chicago, IL, United States; Dallas, Texas, United States; Ne... | Jul 14 | <a href="https://job-boards.greenhouse.io/charlesriverassociates/jobs/8053945">Apply</a> |
 
-## Early career (111)
+## Early career (110)
 
 | Fit | Company | Role | Location | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
@@ -68,7 +66,6 @@ US cybersecurity jobs for new graduates and people with 0 to 2 years of experien
 | ★★★ | SpaceX | Product Security Engineer (Starshield) 🇺🇸<br><sub>AppSec and Product Security</sub> | Hawthorne, CA; Washington, DC | Aug 21 | <a href="https://job-boards.greenhouse.io/spacex/jobs/8738670002">Apply</a> <a href="https://job-boards.greenhouse.io/spacex/jobs/8738708002">2</a> |
 | ★★★ | SpaceX | Product Security Engineer (Starlink) 🇺🇸<br><sub>AppSec and Product Security</sub> | Redmond, WA; Hawthorne, CA; Bastrop, TX | Aug 17 | <a href="https://job-boards.greenhouse.io/spacex/jobs/8719856002">Apply</a> <a href="https://job-boards.greenhouse.io/spacex/jobs/8719859002">2</a> <a href="https://job-boards.greenhouse.io/spacex/jobs/8719864002">3</a> |
 | ★★★ | Accenture Federal Services | Vulnerability Assessment Analyst 🇺🇸 🚫<br><sub>Offensive Security</sub> | Columbia, MD | Jul 8 | <a href="https://job-boards.greenhouse.io/accenturefederalservices/jobs/4695617006">Apply</a> |
-| ★★★ | Obsidian Security US | Software Engineer - AI Security Product<br><sub>AI Security</sub> | Palo Alto, California, USA | Jul 3 | <a href="https://job-boards.greenhouse.io/obsidiansecurity/jobs/5290880008">Apply</a> |
 | ★★ | SpaceX | Security Engineer (Blue Team) 🇺🇸<br><sub>Security Engineering</sub> | Redmond, WA | Dec 28 | <a href="https://job-boards.greenhouse.io/spacex/jobs/9000399002">Apply</a> |
 | ★★ | Booz Allen Hamilton | Cyber Security Engineer 🇺🇸<br><sub>Security Engineering</sub> | MacDill AFB, FL; Tampa, FL | Dec 28 | <a href="https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/MacDill-AFB-FL/Cyber-Security-Engineer_R0254275">Apply</a> |
 | ★★ | Northrop Grumman | Associate Cybersecurity Analyst - Roy Utah 🇺🇸<br><sub>Security Engineering</sub> | United States-Utah-Roy | Dec 24 | <a href="https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Utah-Roy/Associate-Cybersecurity-Analyst---Roy-Utah_R10265222">Apply</a> |
