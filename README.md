@@ -8,7 +8,7 @@ US cybersecurity jobs for new graduates and people with 0 to 2 years of experien
 
 <!-- JOBS_START -->
 
-**5** new grad · **112** early career · **2** new since yesterday · **4,936** company job boards read · last checked Dec 31, 2026 at 10:58 PST
+**5** new grad · **112** early career · **2** new since yesterday · **4,936** company job boards read · last checked Dec 31, 2026 at 16:19 PST
 
 ## New since yesterday (2)
 
