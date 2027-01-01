@@ -510,6 +510,36 @@
   "first_seen": "2026-12-30T19:38-08:00"
  },
  {
+  "key": "gh:5224640007",
+  "company": "Esri",
+  "title": "Security Operations Center Analyst",
+  "location": "Vienna, Virginia, United States",
+  "url": "https://job-boards.greenhouse.io/esri/jobs/5224640007",
+  "level": "early",
+  "category": "SOC and Detection",
+  "stars": 1,
+  "clearance": true,
+  "no_sponsorship": false,
+  "posted": "2026-11-19",
+  "board": "greenhouse:esri",
+  "first_seen": "2027-01-01T08:00-08:00"
+ },
+ {
+  "key": "gh:5246590007",
+  "company": "Esri",
+  "title": "Incident Response Product Security Engineer II",
+  "location": "Redlands, CA",
+  "url": "https://job-boards.greenhouse.io/esri/jobs/5246590007",
+  "level": "early",
+  "category": "AppSec and Product Security",
+  "stars": 3,
+  "clearance": false,
+  "no_sponsorship": true,
+  "posted": "2026-10-27",
+  "board": "greenhouse:esri",
+  "first_seen": "2027-01-01T08:00-08:00"
+ },
+ {
   "key": "gh:5260387007",
   "company": "Anduril",
   "title": "Mission Software Engineer, Mission Systems, Cyber Security",
@@ -570,6 +600,21 @@
   "first_seen": "2026-12-29T17:43-08:00"
  },
  {
+  "key": "gh:5282912007",
+  "company": "Esri",
+  "title": "Incident Response Product Security Engineer II",
+  "location": "Remote Eligible, US",
+  "url": "https://job-boards.greenhouse.io/esri/jobs/5282912007",
+  "level": "early",
+  "category": "AppSec and Product Security",
+  "stars": 3,
+  "clearance": false,
+  "no_sponsorship": true,
+  "posted": "2026-11-03",
+  "board": "greenhouse:esri",
+  "first_seen": "2027-01-01T08:00-08:00"
+ },
+ {
   "key": "gh:5298122007",
   "company": "The Trade Desk",
   "title": "Cybersecurity Software Engineer II",
@@ -583,6 +628,21 @@
   "posted": "2026-11-20",
   "board": "greenhouse:thetradedesk",
   "first_seen": "2026-12-29T18:08-08:00"
+ },
+ {
+  "key": "gh:5302828007",
+  "company": "Esri",
+  "title": "Security Operations Center Analyst",
+  "location": "Redlands, CA",
+  "url": "https://job-boards.greenhouse.io/esri/jobs/5302828007",
+  "level": "early",
+  "category": "SOC and Detection",
+  "stars": 1,
+  "clearance": true,
+  "no_sponsorship": false,
+  "posted": "2026-11-19",
+  "board": "greenhouse:esri",
+  "first_seen": "2027-01-01T08:00-08:00"
  },
  {
   "key": "gh:5308837007",
@@ -2206,7 +2266,8 @@
   "no_sponsorship": false,
   "posted": "2026-12-15",
   "board": "amazon:security",
-  "first_seen": "2026-12-29T12:55-08:00"
+  "first_seen": "2026-12-29T12:55-08:00",
+  "misses": 1
  },
  {
   "key": "www.amazon.jobs/en/jobs/10630304/security-engineer-ii-amz27954-1",
@@ -2221,7 +2282,8 @@
   "no_sponsorship": false,
   "posted": "2026-12-15",
   "board": "amazon:security",
-  "first_seen": "2026-12-29T12:55-08:00"
+  "first_seen": "2026-12-29T12:55-08:00",
+  "misses": 1
  },
  {
   "key": "www.amazon.jobs/en/jobs/10631417/security-engineer-ii-amz10593712",

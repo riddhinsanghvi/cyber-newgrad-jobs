@@ -8,15 +8,13 @@ US cybersecurity jobs for new graduates and people with 0 to 2 years of experien
 
 <!-- JOBS_START -->
 
-**5** new grad · **119** early career · **3** new since yesterday · **5,544** company job boards read · last checked Dec 31, 2026 at 23:34 PST
+**5** new grad · **121** early career · **1** new since yesterday · **5,798** company job boards read · last checked Jan 1, 2027 at 08:00 PST
 
-## New since yesterday (3)
+## New since yesterday (1)
 
 | Fit | Company | Role | Location | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
 | ★★★ | LIGHTFEATHER IO LLC | ServiceNow Platform Security Engineer 🇺🇸<br><sub>Cloud and Infrastructure Security</sub> | Washington, DC | Dec 29 | <a href="https://job-boards.greenhouse.io/lightfeatheriollc/jobs/5521522008">Apply</a> |
-| ★★ | Booz Allen Hamilton | Cyber Security Engineer 🇺🇸<br><sub>Security Engineering</sub> | MacDill AFB, FL; Tampa, FL | Dec 28 | <a href="https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/MacDill-AFB-FL/Cyber-Security-Engineer_R0254275">Apply</a> |
-| ★ | SpaceX | Cyber Assurance Analyst - GRC &#124; Third Party Risk Management (TPRM) 🇺🇸<br><sub>GRC and Risk</sub> | Palo Alto, CA | Dec 30 | <a href="https://job-boards.greenhouse.io/spacex/jobs/8973362002">Apply</a> |
 
 ## New grad (5)
 
@@ -28,7 +26,7 @@ US cybersecurity jobs for new graduates and people with 0 to 2 years of experien
 | ★ | NVIDIA | Research Scientist, AI and Systems Security - PhD New College Grad 2026<br><sub>AI Security</sub> | US, MA, Westford; US, CA, Santa Clara | Nov 25 | <a href="https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-MA-Westford/Research-Scientist--AI-and-Systems-Security---PhD-New-College-Grad-2026_JR2025894">Apply</a> |
 | ★ | Charles River Associates | (2027 Bachelor's/Master's graduates) Cyber &amp; Forensic Technology Consulting Analyst/Associate<br><sub>Forensics</sub> | Boston, MA, United States; Chicago, IL, United States; Dallas, Texas, United States; Ne... | Jul 14 | <a href="https://job-boards.greenhouse.io/charlesriverassociates/jobs/8053945">Apply</a> |
 
-## Early career (119)
+## Early career (121)
 
 | Fit | Company | Role | Location | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
@@ -53,6 +51,7 @@ US cybersecurity jobs for new graduates and people with 0 to 2 years of experien
 | ★★★ | Snorkel AI | Research Scientist, Open Benchmarks Red Team<br><sub>Offensive Security</sub> | New York City, NY (Hybrid); San Francisco, CA (Hybrid) | Nov 13 | <a href="https://job-boards.greenhouse.io/snorkelai/jobs/6260926004">Apply</a> |
 | ★★★ | Vestwell | Application Security Engineer<br><sub>AppSec and Product Security</sub> | New York, NY &#124; Austin, TX &#124; King of Prussia, PA &#124; Scottsdale, AZ | Nov 5 | <a href="https://job-boards.greenhouse.io/vestwell/jobs/8196645003">Apply</a> |
 | ★★★ | Headway | Security Engineer (Detection &amp; Response)<br><sub>SOC and Detection</sub> | Remote, United States | Nov 3 | <a href="https://jobs.ashbyhq.com/headway/373a16fe-81e1-4cf9-8966-43bc16d921fa">Apply</a> |
+| ★★★ | Esri | Incident Response Product Security Engineer II 🚫<br><sub>AppSec and Product Security</sub> | Remote Eligible, US; Redlands, CA | Nov 3 | <a href="https://job-boards.greenhouse.io/esri/jobs/5282912007">Apply</a> <a href="https://job-boards.greenhouse.io/esri/jobs/5246590007">2</a> |
 | ★★★ | Clarity Innovations | Junior Reverse Engineering/Vulnerability Research Engineer<br><sub>Offensive Security</sub> | Columbus, OH | Nov 2 | <a href="https://job-boards.greenhouse.io/clarityinnovates/jobs/5280086007">Apply</a> |
 | ★★★ | Alpaca | AI Security Engineer<br><sub>AI Security</sub> | Remote - Americas | Nov 2 | <a href="https://job-boards.greenhouse.io/alpaca/jobs/6241656004">Apply</a> |
 | ★★★ | CHAOS Industries | Product Security Engineer 🇺🇸<br><sub>AppSec and Product Security</sub> | El Segundo, California, United States | Oct 24 | <a href="https://job-boards.greenhouse.io/chaosindustries/jobs/5270684007">Apply</a> |
@@ -133,6 +132,7 @@ US cybersecurity jobs for new graduates and people with 0 to 2 years of experien
 | ★ | FastSpring | Security and Technology Specialist<br><sub>Security Engineering</sub> | Santa Barbara, California, United States | Nov 25 | <a href="https://job-boards.greenhouse.io/fastspring/jobs/6270392004">Apply</a> |
 | ★ | GRVTY | Computer Network Defense Analyst 2 🇺🇸<br><sub>SOC and Detection</sub> | Fort Meade, Maryland, United States | Nov 24 | <a href="https://job-boards.greenhouse.io/grvty/jobs/4507427009">Apply</a> |
 | ★ | SpaceX | Network Security Administrator 🇺🇸<br><sub>Cloud and Infrastructure Security</sub> | Starbase, TX; Bastrop, TX | Nov 24 | <a href="https://job-boards.greenhouse.io/spacex/jobs/8959579002">Apply</a> <a href="https://job-boards.greenhouse.io/spacex/jobs/8959583002">2</a> |
+| ★ | Esri | Security Operations Center Analyst 🇺🇸<br><sub>SOC and Detection</sub> | Vienna, Virginia, United States; Redlands, CA | Nov 19 | <a href="https://job-boards.greenhouse.io/esri/jobs/5224640007">Apply</a> <a href="https://job-boards.greenhouse.io/esri/jobs/5302828007">2</a> |
 | ★ | Motorola Solutions | Security Operations Center (SOC) Analyst I (Night Shift) 🇺🇸 🚫<br><sub>SOC and Detection</sub> | San Antonio, TX | Nov 18 | <a href="https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/San-Antonio-TX/Security-Operations-Center--SOC--Analyst-I--Night-Shift-_R69854">Apply</a> |
 | ★ | Rillet | Founding GRC Analyst<br><sub>GRC and Risk</sub> | New York City, United States; San Francisco, United States | Nov 16 | <a href="https://jobs.ashbyhq.com/rillet/ee3e313b-d6fc-4af9-bc2e-e18a6ff4c42b">Apply</a> |
 | ★ | AGE Solutions | Security Control Assessor, Jr 🇺🇸<br><sub>GRC and Risk</sub> | Alexandria, Virginia, United States, Chambersburg, Pennsylvania, United States, Fort Me... | Nov 9 | <a href="https://job-boards.greenhouse.io/agecareers/jobs/5477091008">Apply</a> |
