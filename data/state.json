@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-31T16:19:28-08:00",
+ "last_run": "2026-12-31T23:34:00-08:00",
  "failed_boards": [
   "workday:adobe/external_experienced",
   "workday:allstate/allstate_careers",
@@ -9,12 +9,10 @@
   "workday:boeing/EXTERNAL_CAREERS",
   "workday:broadcom/External_Career",
   "workday:caci/External",
-  "workday:capitalone/Capital_One",
   "workday:chevron/jobs",
   "workday:cisco/Cisco_Careers",
   "workday:citi/2",
   "workday:comcast/Comcast_Careers",
-  "workday:crowdstrike/crowdstrikecareers",
   "workday:cvshealth/CVS_Health_Careers",
   "workday:dell/External",
   "workday:disney/disneycareer",
@@ -25,6 +23,7 @@
   "workday:ghr/Lateral-US",
   "workday:globalhr/REC_RTX_Ext_Gateway",
   "workday:hpe/Jobsathpe",
+  "workday:humana/Humana_External_Career_Site",
   "workday:intel/External",
   "workday:kyndryl/KyndrylProfessionalCareers",
   "workday:leidos/External",
@@ -43,7 +42,6 @@
   "workday:target/targetcareers",
   "workday:tmobile/External",
   "workday:travelers/External",
-  "workday:usbank/US_Bank_Careers",
   "workday:vanguard/vanguard_external",
   "workday:verizon/verizon-careers",
   "workday:walmart/WalmartExternal",
@@ -52,6 +50,6 @@
   "workday:zoom/Zoom"
  ],
  "readings": {},
- "last_full": "2026-12-31T10:58:38-08:00",
- "companies": 4936
+ "last_full": "2026-12-31T23:34:00-08:00",
+ "companies": 5544
 }
