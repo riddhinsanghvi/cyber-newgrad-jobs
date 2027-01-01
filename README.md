@@ -8,7 +8,7 @@ US cybersecurity jobs for new graduates and people with 0 to 2 years of experien
 
 <!-- JOBS_START -->
 
-**5** new grad · **121** early career · **1** new since yesterday · **5,798** company job boards read · last checked Jan 1, 2027 at 08:00 PST
+**5** new grad · **119** early career · **1** new since yesterday · **5,798** company job boards read · last checked Jan 1, 2027 at 14:10 PST
 
 ## New since yesterday (1)
 
@@ -26,7 +26,7 @@ US cybersecurity jobs for new graduates and people with 0 to 2 years of experien
 | ★ | NVIDIA | Research Scientist, AI and Systems Security - PhD New College Grad 2026<br><sub>AI Security</sub> | US, MA, Westford; US, CA, Santa Clara | Nov 25 | <a href="https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-MA-Westford/Research-Scientist--AI-and-Systems-Security---PhD-New-College-Grad-2026_JR2025894">Apply</a> |
 | ★ | Charles River Associates | (2027 Bachelor's/Master's graduates) Cyber &amp; Forensic Technology Consulting Analyst/Associate<br><sub>Forensics</sub> | Boston, MA, United States; Chicago, IL, United States; Dallas, Texas, United States; Ne... | Jul 14 | <a href="https://job-boards.greenhouse.io/charlesriverassociates/jobs/8053945">Apply</a> |
 
-## Early career (121)
+## Early career (119)
 
 | Fit | Company | Role | Location | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
@@ -38,8 +38,6 @@ US cybersecurity jobs for new graduates and people with 0 to 2 years of experien
 | ★★★ | Amazon | Security Engineer II - AMZ10593712<br><sub>Security Engineering</sub> | Dallas, Texas, USA, United States | Dec 16 | <a href="https://www.amazon.jobs/en/jobs/10631417/security-engineer-ii-amz10593712">Apply</a> |
 | ★★★ | HiddenLayer | AI Red Teamer<br><sub>AI Security</sub> | Remote- US | Dec 15 | <a href="https://job-boards.greenhouse.io/hiddenlayer/jobs/5327751007">Apply</a> |
 | ★★★ | Fusion Worldwide | Endpoint Security &amp; Vulnerability Analyst<br><sub>Offensive Security</sub> | Boston, MA | Dec 15 | <a href="https://job-boards.greenhouse.io/fusionworldwide/jobs/8235819003">Apply</a> |
-| ★★★ | Amazon | Security Engineer II - AMZ10563810<br><sub>Security Engineering</sub> | Seattle, Washington, USA, United States | Dec 15 | <a href="https://www.amazon.jobs/en/jobs/10629902/security-engineer-ii-amz10563810">Apply</a> |
-| ★★★ | Amazon | Security Engineer II - AMZ27954.1<br><sub>Security Engineering</sub> | Seattle, Washington, USA, United States | Dec 15 | <a href="https://www.amazon.jobs/en/jobs/10630304/security-engineer-ii-amz27954-1">Apply</a> |
 | ★★★ | Cowboyspace | Security Engineer 🇺🇸<br><sub>Security Engineering</sub> | San Carlos, California, United States | Dec 9 | <a href="https://jobs.ashbyhq.com/cowboyspace/6264db15-dba3-4b63-89ef-662599cf32db">Apply</a> |
 | ★★★ | SpaceX | Security Analyst (Vulnerability Management) 🇺🇸<br><sub>Offensive Security</sub> | Starbase, TX | Dec 9 | <a href="https://job-boards.greenhouse.io/spacex/jobs/8973360002">Apply</a> |
 | ★★★ | SpaceX | Security Engineer (Application Security) 🇺🇸<br><sub>AppSec and Product Security</sub> | Palo Alto, CA | Dec 8 | <a href="https://job-boards.greenhouse.io/spacex/jobs/8972637002">Apply</a> |
@@ -152,10 +150,12 @@ US cybersecurity jobs for new graduates and people with 0 to 2 years of experien
 | ★ | GRVTY | Exploitation Analyst 2 🇺🇸<br><sub>Offensive Security</sub> | Fort Meade, Maryland, United States | Aug 11 | <a href="https://job-boards.greenhouse.io/grvty/jobs/4361801009">Apply</a> |
 | ★ | Accenture Federal Services | Cybersecurity Incident Response Triage Analyst 🇺🇸 🚫<br><sub>SOC and Detection</sub> | Arlington, VA | Aug 11 | <a href="https://job-boards.greenhouse.io/accenturefederalservices/jobs/4704329006">Apply</a> |
 
-<details><summary>Closed recently (2)</summary>
+<details><summary>Closed recently (4)</summary>
 
 | Company | Role | Closed |
 | --- | --- | --- |
+| Amazon | Security Engineer II - AMZ10563810 | 2027-01-01 |
+| Amazon | Security Engineer II - AMZ27954.1 | 2027-01-01 |
 | MSG Entertainment Holdings, LLC | Information Security - Summer 2027 Student Associate | 2026-12-31 |
 | Alpaca | Digital Assets Security Engineer | 2026-12-30 |
 

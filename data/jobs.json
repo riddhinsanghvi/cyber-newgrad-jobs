@@ -2267,7 +2267,8 @@
   "posted": "2026-12-15",
   "board": "amazon:security",
   "first_seen": "2026-12-29T12:55-08:00",
-  "misses": 1
+  "misses": 1,
+  "closed_on": "2027-01-01"
  },
  {
   "key": "www.amazon.jobs/en/jobs/10630304/security-engineer-ii-amz27954-1",
@@ -2283,7 +2284,8 @@
   "posted": "2026-12-15",
   "board": "amazon:security",
   "first_seen": "2026-12-29T12:55-08:00",
-  "misses": 1
+  "misses": 1,
+  "closed_on": "2027-01-01"
  },
  {
   "key": "www.amazon.jobs/en/jobs/10631417/security-engineer-ii-amz10593712",
