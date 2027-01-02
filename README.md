@@ -8,13 +8,11 @@ US cybersecurity jobs for new graduates and people with 0 to 2 years of experien
 
 <!-- JOBS_START -->
 
-**5** new grad · **119** early career · **1** new since yesterday · **5,819** company job boards read · last checked Jan 1, 2027 at 18:40 PST
+**5** new grad · **119** early career · **0** new since yesterday · **5,819** company job boards read · last checked Jan 2, 2027 at 01:35 PST
 
-## New since yesterday (1)
+## New since yesterday (0)
 
-| Fit | Company | Role | Location | Posted | Apply |
-| --- | --- | --- | --- | --- | --- |
-| ★★★ | LIGHTFEATHER IO LLC | ServiceNow Platform Security Engineer 🇺🇸<br><sub>Cloud and Infrastructure Security</sub> | Washington, DC | Dec 29 | <a href="https://job-boards.greenhouse.io/lightfeatheriollc/jobs/5521522008">Apply</a> |
+_Nothing right now._
 
 ## New grad (5)
 
